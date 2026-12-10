@@ -1,0 +1,30 @@
+[
+  {
+    "source_path": "/",
+    "source_url": "https://www.yby-irrigation.com/",
+    "kind": "home",
+    "title": "Drip Irrigation System,Micro Spray,Garden Sprinklers,Irrigation Filters,Irrigation Equipment Suppliers- Yibiyuan Water-Saving Equipment Technology Co., Ltd.",
+    "record": "07_company/pages/home.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/about-us",
+    "source_url": "https://www.yby-irrigation.com/about-us",
+    "kind": "about",
+    "title": "Company Profile Water-Saving Irrigation Equipment Supplier - Yibiyuan Water-Saving Equipment",
+    "record": "07_company/pages/about-us.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/contact-us",
+    "source_url": "https://www.yby-irrigation.com/contact-us",
+    "kind": "contact",
+    "title": "Contact Us - Yibiyuan Water-Saving Equipment",
+    "record": "07_company/pages/contact-us.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "target_route": "/contact-us/"
+  }
+]

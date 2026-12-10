@@ -1,0 +1,484 @@
+[
+  {
+    "sha256": "c7a787e1490ffb126cf50ab4ba5a85829d83a3b55e28bf61617eee792b3fabe9",
+    "bytes": 6453056,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202202221639140311615.mp4"
+    ],
+    "page_paths": [
+      "/drip-irrigation-system/precision-irrigation-drip-tape.html"
+    ]
+  },
+  {
+    "sha256": "44b114f8e1018b8be566760b4b4de6aa2a0fa496ecf8e8839b97d78eb0564620",
+    "bytes": 2411597,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202202140940348997712.mp4"
+    ],
+    "page_paths": [
+      "/drip-irrigation-system/adjustable-drip-irrigation-emitters.html"
+    ]
+  },
+  {
+    "sha256": "10887b4b28576b86a1d1be00fed5b40b943fccbc388e5afb1386882b22606f7e",
+    "bytes": 1762900,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202202140941435295773.mp4"
+    ],
+    "page_paths": [
+      "/drip-irrigation-system/labyrinth-drip-irrigation-pipe.html"
+    ]
+  },
+  {
+    "sha256": "c7dc31df5ba5712581fab4ae3dd73a752da277e6f04506eacc4a189d65f44b47",
+    "bytes": 1550749,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202202140942549469075.mp4"
+    ],
+    "page_paths": [
+      "/drip-irrigation-system/integrated-fertilizer-irrigation-system.html"
+    ]
+  },
+  {
+    "sha256": "3e1f82c27c94a587652c63342cc146d27b2f463cba19b5239e5af1ad9a2f08e0",
+    "bytes": 1832227,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202202140944002668464.mp4"
+    ],
+    "page_paths": [
+      "/drip-irrigation-system/automatic-fertiliser-applicator-machine.html"
+    ]
+  },
+  {
+    "sha256": "9b5107078d4a14646bd62aae76f9d3aabc5d19f3c06bcc1430a52ba5ba2a91aa",
+    "bytes": 1870907,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202202140945018503006.mp4"
+    ],
+    "page_paths": [
+      "/micro-irrigation-system/arrow-dripper-micro-irrigation.html"
+    ]
+  },
+  {
+    "sha256": "f79ab9a2686c46d05ab743b4b0fceabf9aa582dbd32d5ea4f82ec931a4089ed4",
+    "bytes": 4859302,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202202140946413223822.mp4"
+    ],
+    "page_paths": [
+      "/micro-irrigation-system/4-way-atomizing-micro-sprinkler.html"
+    ]
+  },
+  {
+    "sha256": "b2f4058f4305292d8dbeef7d06677af9ce025d8aeb135f30b4e13b93d99e8b54",
+    "bytes": 772711,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202202141445184393032.mp4"
+    ],
+    "page_paths": [
+      "/micro-irrigation-system/micro-rain-pipe-irrigation.html"
+    ]
+  },
+  {
+    "sha256": "fbd7632f6e3345fe006edbd5cc3c89b6804160200ef08b948e382503e4ed3ec3",
+    "bytes": 1165395,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202202140948219653761.mp4"
+    ],
+    "page_paths": [
+      "/spray-irrigation/overhead-sprinkler-irrigation.html"
+    ]
+  },
+  {
+    "sha256": "e5d8e7bebdac400381942c87294000994ecee0d0674c08e2fe62eb1c4274b40e",
+    "bytes": 6011511,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202202140949405702988.mp4"
+    ],
+    "page_paths": [
+      "/spray-irrigation/sprinkler-irrigation-on-spike.html"
+    ]
+  },
+  {
+    "sha256": "e140ffeaa78e4cb57b6c75c887b4474c308acb1a73a2781b2b88e79d7d535885",
+    "bytes": 3074621,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202202140950433647031.mp4"
+    ],
+    "page_paths": [
+      "/spray-irrigation/refractive-sprinkler-irrigation.html"
+    ]
+  },
+  {
+    "sha256": "57685f4ee0f636ed0498f0c96f3014983968f775f2d8b70a3992302f41ca9f3f",
+    "bytes": 1646019,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202207221711192841080.mp4"
+    ],
+    "page_paths": [
+      "/spray-irrigation/atomizing-micro-sprinklers-on-spike.html"
+    ]
+  },
+  {
+    "sha256": "6e18bb8fde3c188de5f80a1011f26091f641bfa52e080221f6dc9e991166a11a",
+    "bytes": 2019646,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202202140951500947367.mp4"
+    ],
+    "page_paths": [
+      "/spray-irrigation/micro-rotary-sprinkler-irrigation.html"
+    ]
+  },
+  {
+    "sha256": "9aa93fa977f09022d1cf2ddee8d3c296798dddce826cece9f0f90b2ea40c7c9d",
+    "bytes": 1764483,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202202141446080438926.mp4"
+    ],
+    "page_paths": [
+      "/irrigation-filters/irrigation-filter-system.html"
+    ]
+  },
+  {
+    "sha256": "6cac8997753f70fbc2eb79727c7bb7960a4192b3b4f9e387a3d3caa0623a14ab",
+    "bytes": 851098,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202202140953504852302.mp4"
+    ],
+    "page_paths": [
+      "/irrigation-filters/disc-filters-for-irrigation.html"
+    ]
+  },
+  {
+    "sha256": "3744bad9d73f7e9129b3a548fe91180ac26d78870744e825b377d5fd70b325a8",
+    "bytes": 1589503,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202202141446527587422.mp4"
+    ],
+    "page_paths": [
+      "/greenhouse-roller-benches/two-tier-indoor-grow-rack.html"
+    ]
+  },
+  {
+    "sha256": "3a9ea6156cc408545f82e2735afe3b7b4922c9da8ae7a7fb8b93f615602d28f8",
+    "bytes": 5508928,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202202221606079701514.mp4"
+    ],
+    "page_paths": [
+      "/greenhouse-roller-benches/abs-4x8-flood-tray.html"
+    ]
+  },
+  {
+    "sha256": "2381e260fb6ad82dc6969b5755c4565c7875ab6b92eafa439e8c0bae766024af",
+    "bytes": 2049384,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202207071414187591598.mp4"
+    ],
+    "page_paths": [
+      "/pipes-pipe-fittings/hdpe-pipes-for-irrigation.html"
+    ]
+  },
+  {
+    "sha256": "30843f882ad4d352b6f2083e4ee4bce5be7396539e6f2ea5c5ae225ab6f120a0",
+    "bytes": 3084422,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202207181611329610226.mp4"
+    ],
+    "page_paths": [
+      "/pipes-pipe-fittings/drip-hose-connectors.html"
+    ]
+  },
+  {
+    "sha256": "0807ea670cf64036fd97ed753e1b5bc0be89c0c73ddf08ce27d29a1ec1a8001d",
+    "bytes": 6754725,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202202221529117238865.mp4"
+    ],
+    "page_paths": [
+      "/pipes-pipe-fittings/bypass-valves-for-irrigation-pipes.html"
+    ]
+  },
+  {
+    "sha256": "ed729908ca5056202c1e2ac2797313baa936113f3e319baa896b99d83c3a0edf",
+    "bytes": 5093445,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202202140957076324368.mp4"
+    ],
+    "page_paths": [
+      "/irrigation-parts/pe-pipe-punchers.html"
+    ]
+  },
+  {
+    "sha256": "1eec6f61a2da67299a47e92b89dc83140c583d8bee95cc5efdf9957d298b68c2",
+    "bytes": 2306066,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202202140958126010096.mp4"
+    ],
+    "page_paths": [
+      "/irrigation-parts/capillary-sprinkler-hose.html"
+    ]
+  },
+  {
+    "sha256": "df0367216844f397057418312d628bf263f0bbf2d8b915253c1872f6528dfcc2",
+    "bytes": 5007883,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202202151540557916858.mp4"
+    ],
+    "page_paths": [
+      "/greenhouse-roller-benches/hydroponic-greenhouse-rolling-bench-system.html"
+    ]
+  },
+  {
+    "sha256": "0a63df3b511c232e0d7e8cab3e5053d39d21dc30dbce0c8b5899fcb407a6453d",
+    "bytes": 2751624,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202203081557124850732.mp4"
+    ],
+    "page_paths": [
+      "/hydroponic-system/6-tier-stacking-planter-tower.html"
+    ]
+  },
+  {
+    "sha256": "6cdb0e94bdf96a29c5cbace45df0d7bb9fc43407e5c690b8a0d273648738a384",
+    "bytes": 2467965,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202203091350383257336.mp4"
+    ],
+    "page_paths": [
+      "/hydroponic-system/led-hydroponic-grow-kit.html"
+    ]
+  },
+  {
+    "sha256": "1788ad1f7d435e0a39637b96da3d01f5eeab8d9f141b805d710dec836f3dcd30",
+    "bytes": 5608907,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202203091620515600749.mp4"
+    ],
+    "page_paths": [
+      "/hydroponic-system/10-tier-vertical-hydroponic-garden.html"
+    ]
+  },
+  {
+    "sha256": "6c5915c7be3c130b873ea8b0957c0c7ccea6d5e0a3f11c3c7a3def55e2e99a74",
+    "bytes": 6062105,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202203111105107937956.mp4"
+    ],
+    "page_paths": [
+      "/drip-irrigation-system/arrow-drippers-for-garden-irrigation.html"
+    ]
+  },
+  {
+    "sha256": "a5316dafe958fa0b21f45c27f5082013a05801e0112672c67b49cfb34ccc834f",
+    "bytes": 1281489,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202203240917253835915.mp4"
+    ],
+    "page_paths": [
+      "/drip-irrigation-system/button-dripper-irrigation-system.html"
+    ]
+  },
+  {
+    "sha256": "5a63923bcded47c062e40f8647a6c0175aa4de09242f00580a7da2ce9234bba7",
+    "bytes": 1174291,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202208191440368706869.mp4"
+    ],
+    "page_paths": [
+      "/drip-irrigation-system/drip-fertigation-system.html"
+    ]
+  },
+  {
+    "sha256": "5a166cd7ecdbec2d38f17b3658ff1984b3a9700b2cf9c8ca569bc880cb47a6dd",
+    "bytes": 1774346,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202204011650438437069.mp4",
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202204151624112104233.mp4"
+    ],
+    "page_paths": [
+      "/pipes-pipe-fittings/poly-pipe-irrigation.html",
+      "/drip-irrigation-system/drip-irrigation-tubing.html"
+    ]
+  },
+  {
+    "sha256": "faf1d5b29abfee3644ee3981fc3e411403973436ae074aed474413eb18a6545a",
+    "bytes": 5780148,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202204021440233374463.mp4"
+    ],
+    "page_paths": [
+      "/spray-irrigation/sprinkler-hose-with-holes.html"
+    ]
+  },
+  {
+    "sha256": "d2ed36b09ae04fda2cd7b639022d8ee2e2e550168a2afbd51e822fe0f0838860",
+    "bytes": 1586112,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202204071159188560107.mp4"
+    ],
+    "page_paths": [
+      "/greenhouse-roller-benches/growing-rack-with-hydro-tray.html"
+    ]
+  },
+  {
+    "sha256": "6995671814ddfff560d9962bc5e3b9d5e1102c149a234a09ce6f3a4975eb11f0",
+    "bytes": 2403923,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202204071641035016387.mp4"
+    ],
+    "page_paths": [
+      "/pipes-pipe-fittings/lay-flat-hose-pipe.html"
+    ]
+  },
+  {
+    "sha256": "7bc8053aa550373dbd51169c9d1c4c33f3c918dc9550d26911a102bcde94b015",
+    "bytes": 1018158,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202204081544484557246.mp4"
+    ],
+    "page_paths": [
+      "/drip-irrigation-system/16mm-micro-drip-line-tubing.html"
+    ]
+  },
+  {
+    "sha256": "6088966bb13dba3cf308560741dfdbb2e428defff478586e6d4cc5a86bd5fa4b",
+    "bytes": 4879056,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202204121054129031916.mp4"
+    ],
+    "page_paths": [
+      "/farm-irrigation-system/farm-sprinkler-system.html"
+    ]
+  },
+  {
+    "sha256": "e3648c34177f1fb8da204e87b4c50651b01c06013fe1ec50a4a9d49ca0d2a7b4",
+    "bytes": 1640456,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202204141158558230644.mp4"
+    ],
+    "page_paths": [
+      "/farm-irrigation-system/farm-drip-irrigation-system-design.html"
+    ]
+  },
+  {
+    "sha256": "fcf5a59131a23e3f2c54134777fac0ec235bfb573d5565060077ec838cd163cc",
+    "bytes": 855882,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202204141437472693947.mp4"
+    ],
+    "page_paths": [
+      "/spray-irrigation/plastic-impact-sprinklers.html"
+    ]
+  },
+  {
+    "sha256": "8bbfd0a53a0ea8a378db1cf70512f407da014e2eda2faad40716d66c2a41d687",
+    "bytes": 1092405,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202204141727015746542.mp4"
+    ],
+    "page_paths": [
+      "/spray-irrigation/rain-gun-irrigation-sprinklers.html"
+    ]
+  },
+  {
+    "sha256": "f28a3065a26edd9337d24a31b1633ad6aad0d390c95854f3031fb6e69b3c2423",
+    "bytes": 8275432,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202204211534215415018.mp4"
+    ],
+    "page_paths": [
+      "/spray-irrigation/impact-rain-gun-sprinkler-system.html"
+    ]
+  },
+  {
+    "sha256": "e3df0dd26ab0f8dc05c14a7985e87bd5438afa16a4c24e804f40aa9bc965b10e",
+    "bytes": 8848612,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202204251447584081728.mp4"
+    ],
+    "page_paths": [
+      "/garden-watering/360-automatic-sprinklers-for-lawn.html"
+    ]
+  },
+  {
+    "sha256": "b1fc1e9b1dfb8403a6d1f385041ff7bcae05096dbf7eb76e73c8959a923932ff",
+    "bytes": 4511322,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202204271435495921788.mp4"
+    ],
+    "page_paths": [
+      "/farm-irrigation-system/rain-hose-irrigation.html"
+    ]
+  },
+  {
+    "sha256": "8753510252bd9d17f677458e115aceee88a050f3f527350ee4cec734aa5834da",
+    "bytes": 918200,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202205061458565239659.mp4"
+    ],
+    "page_paths": [
+      "/pipes-pipe-fittings/lightweight-fabric-hose.html"
+    ]
+  },
+  {
+    "sha256": "2bc1f86d244ef4df824f004fcc13865fb5c21efbc23a709a427bffedec8b906b",
+    "bytes": 1257119,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202205101707194095923.mp4"
+    ],
+    "page_paths": [
+      "/drip-irrigation-system/trickle-drip-irrigation-tape.html"
+    ]
+  },
+  {
+    "sha256": "71e0d1050b63ec73567bc1f120e0fdb1f5df243c68510262839190f476d12330",
+    "bytes": 2759877,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202205181616407011600.mp4"
+    ],
+    "page_paths": [
+      "/garden-watering/garden-watering-kit.html"
+    ]
+  },
+  {
+    "sha256": "c04e4806218b9e2c51c30683800407a22788ab3750dbf7974b35efe9effeb2c1",
+    "bytes": 4025697,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202205241700388833666.mp4"
+    ],
+    "page_paths": [
+      "/garden-watering/patio-misting-system.html"
+    ]
+  },
+  {
+    "sha256": "d736f9f01df8fceb5269326e2f921e72ea6e3bfd4f366fdfd54c7e895d3fdf89",
+    "bytes": 6518021,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202206021748274443368.mp4"
+    ],
+    "page_paths": [
+      "/garden-watering/expandable-garden-hose.html"
+    ]
+  },
+  {
+    "sha256": "4ceb36bed570f5487d36c41b3f55d7192a0827d4639c2b1a3ebb82b1260bfff0",
+    "bytes": 877068,
+    "source_urls": [
+      "https://www.yby-irrigation.com/Content/upload/video/202236577/video202207221011089967014.mp4"
+    ],
+    "page_paths": [
+      "/micro-irrigation-system/micro-jet-irrigation.html"
+    ]
+  },
+  {
+    "sha256": "845a242a78a615c564bf8a3727f62f98e58ee7f00a27673d5120f5fe38df4317",
+    "bytes": 4694953,
+    "source_urls": [
+      "https://www.yby-irrigation.com/uploads/36577/video/2024020314022537bd3.mp4"
+    ],
+    "page_paths": [
+      "/pp-compression-fittings/pipe-polypropylene-compression-fittings-equal.html"
+    ]
+  }
+]

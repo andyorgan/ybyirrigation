@@ -1,0 +1,2405 @@
+[
+  {
+    "source_path": "/",
+    "source_url": "https://www.yby-irrigation.com/",
+    "kind": "home",
+    "title": "Drip Irrigation System,Micro Spray,Garden Sprinklers,Irrigation Filters,Irrigation Equipment Suppliers- Yibiyuan Water-Saving Equipment Technology Co., Ltd.",
+    "record": "07_company/pages/home.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/about-us",
+    "source_url": "https://www.yby-irrigation.com/about-us",
+    "kind": "about",
+    "title": "Company Profile Water-Saving Irrigation Equipment Supplier - Yibiyuan Water-Saving Equipment",
+    "record": "07_company/pages/about-us.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/contact-us",
+    "source_url": "https://www.yby-irrigation.com/contact-us",
+    "kind": "contact",
+    "title": "Contact Us - Yibiyuan Water-Saving Equipment",
+    "record": "07_company/pages/contact-us.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "target_route": "/contact-us/"
+  },
+  {
+    "source_path": "/newslist-1",
+    "source_url": "https://www.yby-irrigation.com/newslist-1",
+    "kind": "news_index",
+    "title": "News - Yibiyuan Water-Saving Equipment",
+    "record": "01_sitemap/source-index-pages/newslist-1.json",
+    "target_route_policy": "owner_confirmed; old route mapping requires verification",
+    "review_status": "not_reviewed_in_this_export",
+    "target_route": "/news/"
+  },
+  {
+    "source_path": "/info",
+    "source_url": "https://www.yby-irrigation.com/info/",
+    "kind": "industry_index",
+    "title": "Blog - Yibiyuan Water-Saving Equipment",
+    "record": "01_sitemap/source-index-pages/info.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "target_route": "/info/"
+  },
+  {
+    "source_path": "/products",
+    "source_url": "https://www.yby-irrigation.com/products",
+    "kind": "products_index",
+    "title": "China Hydroponic System Manufacturers, Factory - Customized Irrigation Parts - Yibiyuan Water-Saving Equipment",
+    "record": "01_sitemap/source-index-pages/products.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/drip-irrigation-system",
+    "source_url": "https://www.yby-irrigation.com/drip-irrigation-system/",
+    "kind": "category",
+    "title": "China Drip Irrigation System Manufacturers, Factory - Customized Drip Irrigation System - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/categories/drip-irrigation-system.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/micro-irrigation-system",
+    "source_url": "https://www.yby-irrigation.com/micro-irrigation-system/",
+    "kind": "category",
+    "title": "China Micro Irrigation System Manufacturers- Customized Micro Drip Factory - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/categories/micro-irrigation-system.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/spray-irrigation",
+    "source_url": "https://www.yby-irrigation.com/spray-irrigation/",
+    "kind": "category",
+    "title": "China Sprinkler Irrigation System Manufacturer, Custom Spray Sprinklers Design - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/categories/spray-irrigation.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/irrigation-filters",
+    "source_url": "https://www.yby-irrigation.com/irrigation-filters/",
+    "kind": "category",
+    "title": "China Irrigation Filters Manufacturer, Customized Drip Filter Factory -YIBIYUAN - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/categories/irrigation-filters.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/hydroponic-system",
+    "source_url": "https://www.yby-irrigation.com/hydroponic-system/",
+    "kind": "category",
+    "title": "Hydroponic Grow System China Manufacturer,Custom Hydroponics Farming YIBIYUAN - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/categories/hydroponic-system.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/greenhouse-roller-benches",
+    "source_url": "https://www.yby-irrigation.com/greenhouse-roller-benches/",
+    "kind": "category",
+    "title": "China Greenhouse Rolling Benches Manufacturers, Factory - Customized Greenhouse Rolling Benches - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/categories/greenhouse-roller-benches.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/pipes-pipe-fittings",
+    "source_url": "https://www.yby-irrigation.com/pipes-pipe-fittings/",
+    "kind": "category",
+    "title": "China Pipes & Pipe Fittings Manufacturers, Factory - Customized Pipes & Pipe Fittings - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/categories/pipes-pipe-fittings.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/irrigation-parts",
+    "source_url": "https://www.yby-irrigation.com/irrigation-parts/",
+    "kind": "category",
+    "title": "China Irrigation Parts Manufacturers, Factory - Customized Irrigation Parts - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/categories/irrigation-parts.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/farm-irrigation-system",
+    "source_url": "https://www.yby-irrigation.com/farm-irrigation-system/",
+    "kind": "category",
+    "title": "China Farm Irrigation System Manufacturers, Factory - Customized Farm Irrigation System - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/categories/farm-irrigation-system.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/garden-watering",
+    "source_url": "https://www.yby-irrigation.com/garden-watering/",
+    "kind": "category",
+    "title": "China Garden Watering System Factory - Irrigation Kit and Parts - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/categories/garden-watering.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/farm-irrigation-system/irrigation-equipment",
+    "source_url": "https://www.yby-irrigation.com/farm-irrigation-system/irrigation-equipment/",
+    "kind": "category",
+    "title": "China Other Irrigation Equipment Manufacturers, Factory - Customized Other Irrigation Equipment - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/categories/farm-irrigation-system-irrigation-equipment.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/pp-compression-fittings",
+    "source_url": "https://www.yby-irrigation.com/pp-compression-fittings/",
+    "kind": "category",
+    "title": "China PP Compression Fittings Manufacturers, Factory - Customized PP Compression Fittings - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/categories/pp-compression-fittings.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/geomembrane",
+    "source_url": "https://www.yby-irrigation.com/geomembrane/",
+    "kind": "category",
+    "title": "China Geomembrane Manufacturers, Factory - Customized Geomembrane - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/categories/geomembrane.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/drip-irrigation-system/precision-irrigation-drip-tape.html",
+    "source_url": "https://www.yby-irrigation.com/drip-irrigation-system/precision-irrigation-drip-tape.html",
+    "kind": "product",
+    "title": "China Precision Irrigation Drip Tape 8-15 Mil Factory Price for Sale - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/drip-irrigation-system-precision-irrigation-drip-tape.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/drip-irrigation-system/"
+  },
+  {
+    "source_path": "/drip-irrigation-system/inline-drip-irrigation-pipe.html",
+    "source_url": "https://www.yby-irrigation.com/drip-irrigation-system/inline-drip-irrigation-pipe.html",
+    "kind": "product",
+    "title": "China Inline Drip Irrigation System Manufacturer, Inline Pipe Factory Free Sample -YIBIYUAN - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/drip-irrigation-system-inline-drip-irrigation-pipe.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/drip-irrigation-system/"
+  },
+  {
+    "source_path": "/drip-irrigation-system/adjustable-drip-irrigation-emitters.html",
+    "source_url": "https://www.yby-irrigation.com/drip-irrigation-system/adjustable-drip-irrigation-emitters.html",
+    "kind": "product",
+    "title": "China Adjustable Drip Irrigation Emitters Manufacturer, Adjustable Dripper Factory Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/drip-irrigation-system-adjustable-drip-irrigation-emitters.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/drip-irrigation-system/"
+  },
+  {
+    "source_path": "/drip-irrigation-system/labyrinth-drip-irrigation-pipe.html",
+    "source_url": "https://www.yby-irrigation.com/drip-irrigation-system/labyrinth-drip-irrigation-pipe.html",
+    "kind": "product",
+    "title": "China Customized Labyrinth Drip Irrigation Pipe Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/drip-irrigation-system-labyrinth-drip-irrigation-pipe.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/drip-irrigation-system/"
+  },
+  {
+    "source_path": "/drip-irrigation-system/integrated-fertilizer-irrigation-system.html",
+    "source_url": "https://www.yby-irrigation.com/drip-irrigation-system/integrated-fertilizer-irrigation-system.html",
+    "kind": "product",
+    "title": "China Customized Integrated Fertilizer Irrigation System Manufacturers, Injection Machine Factory - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/drip-irrigation-system-integrated-fertilizer-irrigation-system.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/drip-irrigation-system/"
+  },
+  {
+    "source_path": "/drip-irrigation-system/automatic-fertiliser-applicator-machine.html",
+    "source_url": "https://www.yby-irrigation.com/drip-irrigation-system/automatic-fertiliser-applicator-machine.html",
+    "kind": "product",
+    "title": "China Customised Automatic Fertiliser Applicator Machine Manufacturers, Factory -YIBIYUAN - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/drip-irrigation-system-automatic-fertiliser-applicator-machine.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/drip-irrigation-system/"
+  },
+  {
+    "source_path": "/micro-irrigation-system/arrow-dripper-micro-irrigation.html",
+    "source_url": "https://www.yby-irrigation.com/micro-irrigation-system/arrow-dripper-micro-irrigation.html",
+    "kind": "product",
+    "title": "China Arrow Drip Stakes Micro Irrigation Manufacturer|Free Sample|Factory YIBIYUAN - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/micro-irrigation-system-arrow-dripper-micro-irrigation.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/micro-irrigation-system/"
+  },
+  {
+    "source_path": "/micro-irrigation-system/inline-pressure-compensating-dripper-line.html",
+    "source_url": "https://www.yby-irrigation.com/micro-irrigation-system/inline-pressure-compensating-dripper-line.html",
+    "kind": "product",
+    "title": "China Inline Pressure Compensating Drip Line Manufacturers, PC Drip Emitters Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/micro-irrigation-system-inline-pressure-compensating-dripper-line.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/micro-irrigation-system/"
+  },
+  {
+    "source_path": "/micro-irrigation-system/4-way-atomizing-micro-sprinkler.html",
+    "source_url": "https://www.yby-irrigation.com/micro-irrigation-system/4-way-atomizing-micro-sprinkler.html",
+    "kind": "product",
+    "title": "China 4-way Atomizing Micro Sprayers Manufacturers, Micro Spray Nozzles Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/micro-irrigation-system-4-way-atomizing-micro-sprinkler.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/micro-irrigation-system/"
+  },
+  {
+    "source_path": "/micro-irrigation-system/micro-rain-pipe-irrigation.html",
+    "source_url": "https://www.yby-irrigation.com/micro-irrigation-system/micro-rain-pipe-irrigation.html",
+    "kind": "product",
+    "title": "China Micro Rain Pipe Irrigation Manufacturer, Rain Tape Factory - Free Sample - YBY - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/micro-irrigation-system-micro-rain-pipe-irrigation.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/micro-irrigation-system/"
+  },
+  {
+    "source_path": "/spray-irrigation/overhead-sprinkler-irrigation.html",
+    "source_url": "https://www.yby-irrigation.com/spray-irrigation/overhead-sprinkler-irrigation.html",
+    "kind": "product",
+    "title": "China Customized Overhead Sprinkler Irrigation System for Greenhouse Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/spray-irrigation-overhead-sprinkler-irrigation.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/spray-irrigation/"
+  },
+  {
+    "source_path": "/spray-irrigation/sprinkler-irrigation-on-spike.html",
+    "source_url": "https://www.yby-irrigation.com/spray-irrigation/sprinkler-irrigation-on-spike.html",
+    "kind": "product",
+    "title": "China Irrigation Sprinkler on Spike Manufacturer, Riser Spikes Factory - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/spray-irrigation-sprinkler-irrigation-on-spike.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/spray-irrigation/"
+  },
+  {
+    "source_path": "/spray-irrigation/refractive-sprinkler-irrigation.html",
+    "source_url": "https://www.yby-irrigation.com/spray-irrigation/refractive-sprinkler-irrigation.html",
+    "kind": "product",
+    "title": "China Customized Micro Sprinkler Irrigation System Manufacturers, Micro Sprinkler Heads Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/spray-irrigation-refractive-sprinkler-irrigation.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/spray-irrigation/"
+  },
+  {
+    "source_path": "/spray-irrigation/atomizing-micro-sprinklers-on-spike.html",
+    "source_url": "https://www.yby-irrigation.com/spray-irrigation/atomizing-micro-sprinklers-on-spike.html",
+    "kind": "product",
+    "title": "Drip Micro Sprinklers with Spike Base Manufacturer|Mist Nozzle Free Sample|Factory YIBIYUAN - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/spray-irrigation-atomizing-micro-sprinklers-on-spike.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/spray-irrigation/"
+  },
+  {
+    "source_path": "/spray-irrigation/micro-rotary-sprinkler-irrigation.html",
+    "source_url": "https://www.yby-irrigation.com/spray-irrigation/micro-rotary-sprinkler-irrigation.html",
+    "kind": "product",
+    "title": "China Mini Rotary Sprinkler Irrigation Manufacturer, Mini Rotor Sprinkler Heads Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/spray-irrigation-micro-rotary-sprinkler-irrigation.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/spray-irrigation/"
+  },
+  {
+    "source_path": "/irrigation-filters/irrigation-filter-system.html",
+    "source_url": "https://www.yby-irrigation.com/irrigation-filters/irrigation-filter-system.html",
+    "kind": "product",
+    "title": "China Customized Irrigation Filter System Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/irrigation-filters-irrigation-filter-system.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/irrigation-filters/"
+  },
+  {
+    "source_path": "/irrigation-filters/drip-irrigation-screen-filter.html",
+    "source_url": "https://www.yby-irrigation.com/irrigation-filters/drip-irrigation-screen-filter.html",
+    "kind": "product",
+    "title": "China Customized Drip Irrigation Screen Filter Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/irrigation-filters-drip-irrigation-screen-filter.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/irrigation-filters/"
+  },
+  {
+    "source_path": "/irrigation-filters/sand-filter-system.html",
+    "source_url": "https://www.yby-irrigation.com/irrigation-filters/sand-filter-system.html",
+    "kind": "product",
+    "title": "China Customized Sand Filter System Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/irrigation-filters-sand-filter-system.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/irrigation-filters/"
+  },
+  {
+    "source_path": "/irrigation-filters/disc-filters-for-irrigation.html",
+    "source_url": "https://www.yby-irrigation.com/irrigation-filters/disc-filters-for-irrigation.html",
+    "kind": "product",
+    "title": "China Customized Disc Filters for Irrigation Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/irrigation-filters-disc-filters-for-irrigation.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/irrigation-filters/"
+  },
+  {
+    "source_path": "/irrigation-filters/irrigation-backwash-filters.html",
+    "source_url": "https://www.yby-irrigation.com/irrigation-filters/irrigation-backwash-filters.html",
+    "kind": "product",
+    "title": "China Customized Irrigation Backwash Filters Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/irrigation-filters-irrigation-backwash-filters.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/irrigation-filters/"
+  },
+  {
+    "source_path": "/hydroponic-system/vertical-hydroponic-tower-gardening.html",
+    "source_url": "https://www.yby-irrigation.com/hydroponic-system/vertical-hydroponic-tower-gardening.html",
+    "kind": "product",
+    "title": "China Customized Vertical Hydroponic Tower Gardening Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/hydroponic-system-vertical-hydroponic-tower-gardening.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/hydroponic-system/"
+  },
+  {
+    "source_path": "/hydroponic-system/rotary-hydroponic-planter-tower.html",
+    "source_url": "https://www.yby-irrigation.com/hydroponic-system/rotary-hydroponic-planter-tower.html",
+    "kind": "product",
+    "title": "China Customized Vertical Hydroponics Planter Tower Manufacturer, DIY Hydro Tower Factory - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/hydroponic-system-rotary-hydroponic-planter-tower.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/hydroponic-system/"
+  },
+  {
+    "source_path": "/greenhouse-roller-benches/two-tier-indoor-grow-rack.html",
+    "source_url": "https://www.yby-irrigation.com/greenhouse-roller-benches/two-tier-indoor-grow-rack.html",
+    "kind": "product",
+    "title": "China Customized Two-tier Indoor Grow Rack Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/greenhouse-roller-benches-two-tier-indoor-grow-rack.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/greenhouse-roller-benches/"
+  },
+  {
+    "source_path": "/greenhouse-roller-benches/abs-4x8-flood-tray.html",
+    "source_url": "https://www.yby-irrigation.com/greenhouse-roller-benches/abs-4x8-flood-tray.html",
+    "kind": "product",
+    "title": "4x8 Flood Tray Manufacturer, Custom 4x4 Hydroponic Ebb and Flow Grow System - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/greenhouse-roller-benches-abs-4x8-flood-tray.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/greenhouse-roller-benches/"
+  },
+  {
+    "source_path": "/greenhouse-roller-benches/sliding-growing-flood-table.html",
+    "source_url": "https://www.yby-irrigation.com/greenhouse-roller-benches/sliding-growing-flood-table.html",
+    "kind": "product",
+    "title": "China Customized Sliding Flood Tables for Hydroponics Growing Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/greenhouse-roller-benches-sliding-growing-flood-table.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/greenhouse-roller-benches/"
+  },
+  {
+    "source_path": "/pipes-pipe-fittings/hdpe-pipes-for-irrigation.html",
+    "source_url": "https://www.yby-irrigation.com/pipes-pipe-fittings/hdpe-pipes-for-irrigation.html",
+    "kind": "product",
+    "title": "China Customized HDPE Pipes for Irrigation, PE100 Fusion Tubing Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/pipes-pipe-fittings-hdpe-pipes-for-irrigation.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/pipes-pipe-fittings/"
+  },
+  {
+    "source_path": "/pipes-pipe-fittings/flat-irrigation-distribution-pipes.html",
+    "source_url": "https://www.yby-irrigation.com/pipes-pipe-fittings/flat-irrigation-distribution-pipes.html",
+    "kind": "product",
+    "title": "China Custom Flat Irrigation Distribution Water Pipes Manufacturer, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/pipes-pipe-fittings-flat-irrigation-distribution-pipes.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/pipes-pipe-fittings/"
+  },
+  {
+    "source_path": "/pipes-pipe-fittings/layflat-capillary-hoses.html",
+    "source_url": "https://www.yby-irrigation.com/pipes-pipe-fittings/layflat-capillary-hoses.html",
+    "kind": "product",
+    "title": "China PE Drip Lateral Manufacturer, Capillary Hoses Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/pipes-pipe-fittings-layflat-capillary-hoses.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/pipes-pipe-fittings/"
+  },
+  {
+    "source_path": "/pipes-pipe-fittings/drip-hose-connectors.html",
+    "source_url": "https://www.yby-irrigation.com/pipes-pipe-fittings/drip-hose-connectors.html",
+    "kind": "product",
+    "title": "China Drip Irrigation Connectors Manufacturer- Hose Fittings Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/pipes-pipe-fittings-drip-hose-connectors.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/pipes-pipe-fittings/"
+  },
+  {
+    "source_path": "/pipes-pipe-fittings/irrigation-pipe-tee-joints.html",
+    "source_url": "https://www.yby-irrigation.com/pipes-pipe-fittings/irrigation-pipe-tee-joints.html",
+    "kind": "product",
+    "title": "China Customized Irrigation Pipe Tee Joints Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/pipes-pipe-fittings-irrigation-pipe-tee-joints.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/pipes-pipe-fittings/"
+  },
+  {
+    "source_path": "/pipes-pipe-fittings/irrigation-pe-pipe-elbows.html",
+    "source_url": "https://www.yby-irrigation.com/pipes-pipe-fittings/irrigation-pe-pipe-elbows.html",
+    "kind": "product",
+    "title": "China Irrigation PE Pipe Elbows Manufacturers, Factory Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/pipes-pipe-fittings-irrigation-pe-pipe-elbows.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/pipes-pipe-fittings/"
+  },
+  {
+    "source_path": "/pipes-pipe-fittings/bypass-valves-for-irrigation-pipes.html",
+    "source_url": "https://www.yby-irrigation.com/pipes-pipe-fittings/bypass-valves-for-irrigation-pipes.html",
+    "kind": "product",
+    "title": "China Bypass Valves for Irrigation Pipes Manufacturer, Drip Valve Factory -Free Sample -YIBIYUAN - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/pipes-pipe-fittings-bypass-valves-for-irrigation-pipes.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/pipes-pipe-fittings/"
+  },
+  {
+    "source_path": "/pipes-pipe-fittings/pe-straight-connectors.html",
+    "source_url": "https://www.yby-irrigation.com/pipes-pipe-fittings/pe-straight-connectors.html",
+    "kind": "product",
+    "title": "China Customized PE Straight Connectors Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/pipes-pipe-fittings-pe-straight-connectors.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/pipes-pipe-fittings/"
+  },
+  {
+    "source_path": "/irrigation-parts/auto-venturi-fertilizer-injectors.html",
+    "source_url": "https://www.yby-irrigation.com/irrigation-parts/auto-venturi-fertilizer-injectors.html",
+    "kind": "product",
+    "title": "China Customized Auto Venturi Fertilizer Injectors Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/irrigation-parts-auto-venturi-fertilizer-injectors.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/irrigation-parts/"
+  },
+  {
+    "source_path": "/irrigation-parts/pe-pipe-punchers.html",
+    "source_url": "https://www.yby-irrigation.com/irrigation-parts/pe-pipe-punchers.html",
+    "kind": "product",
+    "title": "China Customized PE Pipe Punchers Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/irrigation-parts-pe-pipe-punchers.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/irrigation-parts/"
+  },
+  {
+    "source_path": "/irrigation-parts/pvc-ball-valves-for-irrigation.html",
+    "source_url": "https://www.yby-irrigation.com/irrigation-parts/pvc-ball-valves-for-irrigation.html",
+    "kind": "product",
+    "title": "China PVC Ball Valves for Irrigation Manufacturers, Shut off Valve Factory -Free Sample -YIBIYUAN - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/irrigation-parts-pvc-ball-valves-for-irrigation.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/irrigation-parts/"
+  },
+  {
+    "source_path": "/irrigation-parts/capillary-sprinkler-hose.html",
+    "source_url": "https://www.yby-irrigation.com/irrigation-parts/capillary-sprinkler-hose.html",
+    "kind": "product",
+    "title": "Perforated Hose Sprinkler System Manufacturer, Factory Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/irrigation-parts-capillary-sprinkler-hose.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/irrigation-parts/"
+  },
+  {
+    "source_path": "/irrigation-parts/drip-pressure-regulator.html",
+    "source_url": "https://www.yby-irrigation.com/irrigation-parts/drip-pressure-regulator.html",
+    "kind": "product",
+    "title": "China Customized Drip Pressure Regulator Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/irrigation-parts-drip-pressure-regulator.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/irrigation-parts/"
+  },
+  {
+    "source_path": "/pipes-pipe-fittings/irrigation-pipe-end-closures.html",
+    "source_url": "https://www.yby-irrigation.com/pipes-pipe-fittings/irrigation-pipe-end-closures.html",
+    "kind": "product",
+    "title": "China 16mm PE Drip Fittings Manufacturers, Drip Line Fitting Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/pipes-pipe-fittings-irrigation-pipe-end-closures.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/pipes-pipe-fittings/"
+  },
+  {
+    "source_path": "/greenhouse-roller-benches/hydroponic-greenhouse-rolling-bench-system.html",
+    "source_url": "https://www.yby-irrigation.com/greenhouse-roller-benches/hydroponic-greenhouse-rolling-bench-system.html",
+    "kind": "product",
+    "title": "China Customized Hydroponics Greenhouse Rolling Bench System Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/greenhouse-roller-benches-hydroponic-greenhouse-rolling-bench-system.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/greenhouse-roller-benches/"
+  },
+  {
+    "source_path": "/greenhouse-roller-benches/greenhouse-rolling-benches-for-growing.html",
+    "source_url": "https://www.yby-irrigation.com/greenhouse-roller-benches/greenhouse-rolling-benches-for-growing.html",
+    "kind": "product",
+    "title": "China Customized Greenhouse Rolling Benches for Growing Cannabis, Factory - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/greenhouse-roller-benches-greenhouse-rolling-benches-for-growing.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/greenhouse-roller-benches/"
+  },
+  {
+    "source_path": "/hydroponic-system/6-tier-stacking-planter-tower.html",
+    "source_url": "https://www.yby-irrigation.com/hydroponic-system/6-tier-stacking-planter-tower.html",
+    "kind": "product",
+    "title": "China Customized 6-tier Stacking Planter Tower Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/hydroponic-system-6-tier-stacking-planter-tower.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/hydroponic-system/"
+  },
+  {
+    "source_path": "/hydroponic-system/dutch-bucket-hydroponic-system.html",
+    "source_url": "https://www.yby-irrigation.com/hydroponic-system/dutch-bucket-hydroponic-system.html",
+    "kind": "product",
+    "title": "China Customized Dutch Bucket Hydroponic System Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/hydroponic-system-dutch-bucket-hydroponic-system.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/hydroponic-system/"
+  },
+  {
+    "source_path": "/hydroponic-system/4-tier-hydroponic-garden-kit-with-led-lights.html",
+    "source_url": "https://www.yby-irrigation.com/hydroponic-system/4-tier-hydroponic-garden-kit-with-led-lights.html",
+    "kind": "product",
+    "title": "China Customized 4-tier Hydroponic Garden Kit With LED Lights Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/hydroponic-system-4-tier-hydroponic-garden-kit-with-led-lights.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/hydroponic-system/"
+  },
+  {
+    "source_path": "/hydroponic-system/led-hydroponic-grow-kit.html",
+    "source_url": "https://www.yby-irrigation.com/hydroponic-system/led-hydroponic-grow-kit.html",
+    "kind": "product",
+    "title": "China Customized LED Hydroponic Grow Kit Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/hydroponic-system-led-hydroponic-grow-kit.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/hydroponic-system/"
+  },
+  {
+    "source_path": "/hydroponic-system/12-planter-smart-garden-with-led.html",
+    "source_url": "https://www.yby-irrigation.com/hydroponic-system/12-planter-smart-garden-with-led.html",
+    "kind": "product",
+    "title": "China Customized 12-planter Smart Garden With LED Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/hydroponic-system-12-planter-smart-garden-with-led.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/hydroponic-system/"
+  },
+  {
+    "source_path": "/hydroponic-system/10-tier-vertical-hydroponic-garden.html",
+    "source_url": "https://www.yby-irrigation.com/hydroponic-system/10-tier-vertical-hydroponic-garden.html",
+    "kind": "product",
+    "title": "China Customized 10-tier Vertical Hydroponic Garden Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/hydroponic-system-10-tier-vertical-hydroponic-garden.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/hydroponic-system/"
+  },
+  {
+    "source_path": "/drip-irrigation-system/arrow-drippers-for-garden-irrigation.html",
+    "source_url": "https://www.yby-irrigation.com/drip-irrigation-system/arrow-drippers-for-garden-irrigation.html",
+    "kind": "product",
+    "title": "Bend Arrow Drippers For Garden Irrigation|Dripper System for Potted Plants China Factory|Free Sample|YIBIYUAN - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/drip-irrigation-system-arrow-drippers-for-garden-irrigation.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/drip-irrigation-system/"
+  },
+  {
+    "source_path": "/drip-irrigation-system/button-dripper-irrigation-system.html",
+    "source_url": "https://www.yby-irrigation.com/drip-irrigation-system/button-dripper-irrigation-system.html",
+    "kind": "product",
+    "title": "Button Dripper Irrigation System China Manufacturers, DIY -Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/drip-irrigation-system-button-dripper-irrigation-system.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/drip-irrigation-system/"
+  },
+  {
+    "source_path": "/drip-irrigation-system/drip-fertigation-system.html",
+    "source_url": "https://www.yby-irrigation.com/drip-irrigation-system/drip-fertigation-system.html",
+    "kind": "product",
+    "title": "Drip Fertigation System China Manufacturers|Fertilizer Tanks|Multiple-Channel - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/drip-irrigation-system-drip-fertigation-system.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/drip-irrigation-system/"
+  },
+  {
+    "source_path": "/pipes-pipe-fittings/poly-pipe-irrigation.html",
+    "source_url": "https://www.yby-irrigation.com/pipes-pipe-fittings/poly-pipe-irrigation.html",
+    "kind": "product",
+    "title": "China Poly Pipes Manufacturers, 1\" 2\" 3\" 4-inch LDPE Irrigation Pipe -Free Sample -YIBIYUAN - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/pipes-pipe-fittings-poly-pipe-irrigation.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/pipes-pipe-fittings/"
+  },
+  {
+    "source_path": "/spray-irrigation/sprinkler-hose-with-holes.html",
+    "source_url": "https://www.yby-irrigation.com/spray-irrigation/sprinkler-hose-with-holes.html",
+    "kind": "product",
+    "title": "Water Sprinkler Hose With Holes China Manufacturer/22mm/28mm/40mm/50mm/63mm- Free Sample -YIBIYUAN - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/spray-irrigation-sprinkler-hose-with-holes.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/spray-irrigation/"
+  },
+  {
+    "source_path": "/greenhouse-roller-benches/growing-rack-with-hydro-tray.html",
+    "source_url": "https://www.yby-irrigation.com/greenhouse-roller-benches/growing-rack-with-hydro-tray.html",
+    "kind": "product",
+    "title": "China Customized Hydroponic Grow Rack for Microgreens Manufacturer- for Hemps - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/greenhouse-roller-benches-growing-rack-with-hydro-tray.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/greenhouse-roller-benches/"
+  },
+  {
+    "source_path": "/pipes-pipe-fittings/lay-flat-hose-pipe.html",
+    "source_url": "https://www.yby-irrigation.com/pipes-pipe-fittings/lay-flat-hose-pipe.html",
+    "kind": "product",
+    "title": "China Lay-flat Hose Pipe Manufacturers, Irrigation Hose Factory -Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/pipes-pipe-fittings-lay-flat-hose-pipe.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/pipes-pipe-fittings/"
+  },
+  {
+    "source_path": "/drip-irrigation-system/16mm-micro-drip-line-tubing.html",
+    "source_url": "https://www.yby-irrigation.com/drip-irrigation-system/16mm-micro-drip-line-tubing.html",
+    "kind": "product",
+    "title": "China Customized 16mm Micro Drip Line Tubing Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/drip-irrigation-system-16mm-micro-drip-line-tubing.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/drip-irrigation-system/"
+  },
+  {
+    "source_path": "/farm-irrigation-system/farm-sprinkler-system.html",
+    "source_url": "https://www.yby-irrigation.com/farm-irrigation-system/farm-sprinkler-system.html",
+    "kind": "product",
+    "title": "China Custom Large Large Farm Irrigation System Manufacturers - Free Sprinkler Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/farm-irrigation-system-farm-sprinkler-system.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/farm-irrigation-system/"
+  },
+  {
+    "source_path": "/farm-irrigation-system/farm-drip-irrigation-system-design.html",
+    "source_url": "https://www.yby-irrigation.com/farm-irrigation-system/farm-drip-irrigation-system-design.html",
+    "kind": "product",
+    "title": "China Customized Farm Drip Irrigation System Design Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/farm-irrigation-system-farm-drip-irrigation-system-design.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/farm-irrigation-system/"
+  },
+  {
+    "source_path": "/spray-irrigation/plastic-impact-sprinklers.html",
+    "source_url": "https://www.yby-irrigation.com/spray-irrigation/plastic-impact-sprinklers.html",
+    "kind": "product",
+    "title": "China 360 Low-pressure Plastic Impact Sprinklers Manufacturers, Factory - 1/2 inch Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/spray-irrigation-plastic-impact-sprinklers.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/spray-irrigation/"
+  },
+  {
+    "source_path": "/spray-irrigation/rain-gun-irrigation-sprinklers.html",
+    "source_url": "https://www.yby-irrigation.com/spray-irrigation/rain-gun-irrigation-sprinklers.html",
+    "kind": "product",
+    "title": "China Rain Gun Irrigation Sprinklers System Manufacturer, Factory Free Sample -YIBIYUAN - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/spray-irrigation-rain-gun-irrigation-sprinklers.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/spray-irrigation/"
+  },
+  {
+    "source_path": "/drip-irrigation-system/drip-irrigation-tubing.html",
+    "source_url": "https://www.yby-irrigation.com/drip-irrigation-system/drip-irrigation-tubing.html",
+    "kind": "product",
+    "title": "China PE Drip Irrigation Tubing Manufacturer, PVC Micro Tubing - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/drip-irrigation-system-drip-irrigation-tubing.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/drip-irrigation-system/"
+  },
+  {
+    "source_path": "/spray-irrigation/impact-rain-gun-sprinkler-system.html",
+    "source_url": "https://www.yby-irrigation.com/spray-irrigation/impact-rain-gun-sprinkler-system.html",
+    "kind": "product",
+    "title": "China Customized Impact Rain Gun Sprinkler System Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/spray-irrigation-impact-rain-gun-sprinkler-system.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/spray-irrigation/"
+  },
+  {
+    "source_path": "/drip-irrigation-system/drip-irrigation-kit-for-1-hectare.html",
+    "source_url": "https://www.yby-irrigation.com/drip-irrigation-system/drip-irrigation-kit-for-1-hectare.html",
+    "kind": "product",
+    "title": "Custom Drip Irrigation Kit For 1 Hectare Vegetable Gardens, Trees, Small Farms - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/drip-irrigation-system-drip-irrigation-kit-for-1-hectare.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/drip-irrigation-system/"
+  },
+  {
+    "source_path": "/garden-watering/360-automatic-sprinklers-for-lawn.html",
+    "source_url": "https://www.yby-irrigation.com/garden-watering/360-automatic-sprinklers-for-lawn.html",
+    "kind": "product",
+    "title": "China 360 Automatic Garden Sprinklers For Lawn Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/garden-watering-360-automatic-sprinklers-for-lawn.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/garden-watering/"
+  },
+  {
+    "source_path": "/spray-irrigation/120-degree-oscillating-sprinklers.html",
+    "source_url": "https://www.yby-irrigation.com/spray-irrigation/120-degree-oscillating-sprinklers.html",
+    "kind": "product",
+    "title": "China Customized 120-degree Oscillating Sprinklers Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/spray-irrigation-120-degree-oscillating-sprinklers.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/spray-irrigation/"
+  },
+  {
+    "source_path": "/farm-irrigation-system/rain-hose-irrigation.html",
+    "source_url": "https://www.yby-irrigation.com/farm-irrigation-system/rain-hose-irrigation.html",
+    "kind": "product",
+    "title": "China Black Black Rain Hose Irrigation Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/farm-irrigation-system-rain-hose-irrigation.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/farm-irrigation-system/"
+  },
+  {
+    "source_path": "/pipes-pipe-fittings/lightweight-fabric-hose.html",
+    "source_url": "https://www.yby-irrigation.com/pipes-pipe-fittings/lightweight-fabric-hose.html",
+    "kind": "product",
+    "title": "China Customized Lightweight Fabric Hose Manufacturer, Hosepipe Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/pipes-pipe-fittings-lightweight-fabric-hose.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/pipes-pipe-fittings/"
+  },
+  {
+    "source_path": "/drip-irrigation-system/trickle-drip-irrigation-tape.html",
+    "source_url": "https://www.yby-irrigation.com/drip-irrigation-system/trickle-drip-irrigation-tape.html",
+    "kind": "product",
+    "title": "China Trickle Drip Irrigation Tape Manufacturers, Factory Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/drip-irrigation-system-trickle-drip-irrigation-tape.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/drip-irrigation-system/"
+  },
+  {
+    "source_path": "/garden-watering/garden-watering-kit.html",
+    "source_url": "https://www.yby-irrigation.com/garden-watering/garden-watering-kit.html",
+    "kind": "product",
+    "title": "China Customized Garden Watering Kit - Misting Irrigation System Manufacturer - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/garden-watering-garden-watering-kit.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/garden-watering/"
+  },
+  {
+    "source_path": "/garden-watering/patio-misting-system.html",
+    "source_url": "https://www.yby-irrigation.com/garden-watering/patio-misting-system.html",
+    "kind": "product",
+    "title": "China Custom Patio Misting System for Cooling Manufacturer, Backyard Cooling Kit Factory -YIBIYUAN - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/garden-watering-patio-misting-system.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/garden-watering/"
+  },
+  {
+    "source_path": "/garden-watering/expandable-garden-hose.html",
+    "source_url": "https://www.yby-irrigation.com/garden-watering/expandable-garden-hose.html",
+    "kind": "product",
+    "title": "China Customized Expandable Garden Hose 25/50/75/10 FT Manufacturer, Factory - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/garden-watering-expandable-garden-hose.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/garden-watering/"
+  },
+  {
+    "source_path": "/garden-watering/magic-hose-50-100ft.html",
+    "source_url": "https://www.yby-irrigation.com/garden-watering/magic-hose-50-100ft.html",
+    "kind": "product",
+    "title": "China Custom Magic Hose 50/100ft for Garden Watering / Car Washing Manufacturer for Garden Watering - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/garden-watering-magic-hose-50-100ft.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/garden-watering/"
+  },
+  {
+    "source_path": "/farm-irrigation-system/solar-irrigation-system.html",
+    "source_url": "https://www.yby-irrigation.com/farm-irrigation-system/solar-irrigation-system.html",
+    "kind": "product",
+    "title": "China Custom Solar Farm Irrigation System Manufacturer, Solar Water Pump for Farming - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/farm-irrigation-system-solar-irrigation-system.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/farm-irrigation-system/"
+  },
+  {
+    "source_path": "/pipes-pipe-fittings/sprinkler-fittings.html",
+    "source_url": "https://www.yby-irrigation.com/pipes-pipe-fittings/sprinkler-fittings.html",
+    "kind": "product",
+    "title": "China Plastic Sprinkler Fittings Manufacturers, Rain Pipe Connectors Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/pipes-pipe-fittings-sprinkler-fittings.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/pipes-pipe-fittings/"
+  },
+  {
+    "source_path": "/micro-irrigation-system/micro-jet-irrigation.html",
+    "source_url": "https://www.yby-irrigation.com/micro-irrigation-system/micro-jet-irrigation.html",
+    "kind": "product",
+    "title": "China Custom Micro Jet Sprinkler Irrigation Manufacturer, Factory -Micro Spray Jets Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/micro-irrigation-system-micro-jet-irrigation.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/micro-irrigation-system/"
+  },
+  {
+    "source_path": "/drip-irrigation-system/drip-system-parts.html",
+    "source_url": "https://www.yby-irrigation.com/drip-irrigation-system/drip-system-parts.html",
+    "kind": "product",
+    "title": "China Drip Irrigation System Parts Manufacturer, Drip Line Irrigation Connectors Factory -Free Sample -YIBIYUAN - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/drip-irrigation-system-drip-system-parts.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/drip-irrigation-system/"
+  },
+  {
+    "source_path": "/drip-irrigation-system/components-of-drip-irrigation-system.html",
+    "source_url": "https://www.yby-irrigation.com/drip-irrigation-system/components-of-drip-irrigation-system.html",
+    "kind": "product",
+    "title": "China Customized Components Of Drip Irrigation System Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/drip-irrigation-system-components-of-drip-irrigation-system.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/drip-irrigation-system/"
+  },
+  {
+    "source_path": "/hydroponic-system/aeroponic-tower-garden.html",
+    "source_url": "https://www.yby-irrigation.com/hydroponic-system/aeroponic-tower-garden.html",
+    "kind": "product",
+    "title": "China Food-grade Food-grade Aeroponic Tower Garden Manufacturer, DIY aeroponics tower system Factory -For Sale - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/hydroponic-system-aeroponic-tower-garden.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/hydroponic-system/"
+  },
+  {
+    "source_path": "/pipes-pipe-fittings/agricultural-mulch-film.html",
+    "source_url": "https://www.yby-irrigation.com/pipes-pipe-fittings/agricultural-mulch-film.html",
+    "kind": "product",
+    "title": "China Customized Plastic Agricultural Mulch Film Manufacturer, PE Mulching Sheet Factory -Free Sample -YIBIYUAN - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/pipes-pipe-fittings-agricultural-mulch-film.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/pipes-pipe-fittings/"
+  },
+  {
+    "source_path": "/pipes-pipe-fittings/sun-shade-net.html",
+    "source_url": "https://www.yby-irrigation.com/pipes-pipe-fittings/sun-shade-net.html",
+    "kind": "product",
+    "title": "China Customized Agriculture Sun Shade Net Manufacturers, Shade Netting Factory Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/pipes-pipe-fittings-sun-shade-net.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/pipes-pipe-fittings/"
+  },
+  {
+    "source_path": "/pipes-pipe-fittings/greenhouse-shade-cloth.html",
+    "source_url": "https://www.yby-irrigation.com/pipes-pipe-fittings/greenhouse-shade-cloth.html",
+    "kind": "product",
+    "title": "China Customized Greenhouse Shade Cloth Manufacturer, Shading Net Factory Free Sample -YIBIYUAN - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/pipes-pipe-fittings-greenhouse-shade-cloth.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/pipes-pipe-fittings/"
+  },
+  {
+    "source_path": "/spray-irrigation/big-rain-gun-water-irrigation-cannon.html",
+    "source_url": "https://www.yby-irrigation.com/spray-irrigation/big-rain-gun-water-irrigation-cannon.html",
+    "kind": "product",
+    "title": "China Water Irrigation Cannon Manufacturer, Big Rain Gun with Stand Factory Wholesale - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/spray-irrigation-big-rain-gun-water-irrigation-cannon.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/spray-irrigation/"
+  },
+  {
+    "source_path": "/farm-irrigation-system/agriculture-drip-irrigation-pipe.html",
+    "source_url": "https://www.yby-irrigation.com/farm-irrigation-system/agriculture-drip-irrigation-pipe.html",
+    "kind": "product",
+    "title": "China Custom Agriculture Drip Irrigation Pipe Manufacturer, drip system Factory Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/farm-irrigation-system-agriculture-drip-irrigation-pipe.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/farm-irrigation-system/"
+  },
+  {
+    "source_path": "/drip-irrigation-system/drip-irrigation-for-tomatoes.html",
+    "source_url": "https://www.yby-irrigation.com/drip-irrigation-system/drip-irrigation-for-tomatoes.html",
+    "kind": "product",
+    "title": "China Customized Drip Irrigation For Tomatoes Manufacturer, Factory Price -Free Sample -YIBIYUAN - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/drip-irrigation-system-drip-irrigation-for-tomatoes.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/drip-irrigation-system/"
+  },
+  {
+    "source_path": "/pipes-pipe-fittings/black-plastic-weed-barrier.html",
+    "source_url": "https://www.yby-irrigation.com/pipes-pipe-fittings/black-plastic-weed-barrier.html",
+    "kind": "product",
+    "title": "China Customized Black Plastic Weed Barrier Manufacturers, Weed Control Sheet Factory Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/pipes-pipe-fittings-black-plastic-weed-barrier.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/pipes-pipe-fittings/"
+  },
+  {
+    "source_path": "/drip-irrigation-system/vegetable-garden-irrigation.html",
+    "source_url": "https://www.yby-irrigation.com/drip-irrigation-system/vegetable-garden-irrigation.html",
+    "kind": "product",
+    "title": "China Customized Vegetable Garden Irrigation Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/drip-irrigation-system-vegetable-garden-irrigation.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/drip-irrigation-system/"
+  },
+  {
+    "source_path": "/garden-watering/drip-sprinkler-system.html",
+    "source_url": "https://www.yby-irrigation.com/garden-watering/drip-sprinkler-system.html",
+    "kind": "product",
+    "title": "China Drip Sprinkler System for Grass Watering Manufacturer, Micro Watering Heads Factory Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/garden-watering-drip-sprinkler-system.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/garden-watering/"
+  },
+  {
+    "source_path": "/pipes-pipe-fittings/drip-irrigation-accessories.html",
+    "source_url": "https://www.yby-irrigation.com/pipes-pipe-fittings/drip-irrigation-accessories.html",
+    "kind": "product",
+    "title": "China Drip Irrigation Accessories and Tools and Tools Manufacturer, Factory Free Sample -YIBIYUAN - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/pipes-pipe-fittings-drip-irrigation-accessories.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/pipes-pipe-fittings/"
+  },
+  {
+    "source_path": "/pipes-pipe-fittings/pvc-layflat-hose.html",
+    "source_url": "https://www.yby-irrigation.com/pipes-pipe-fittings/pvc-layflat-hose.html",
+    "kind": "product",
+    "title": "China Custom PVC Layflat Hose Manufacturer, 6-inch for Sale - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/pipes-pipe-fittings-pvc-layflat-hose.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/pipes-pipe-fittings/"
+  },
+  {
+    "source_path": "/pp-compression-fittings/pipe-polypropylene-compression-fittings-equal.html",
+    "source_url": "https://www.yby-irrigation.com/pp-compression-fittings/pipe-polypropylene-compression-fittings-equal.html",
+    "kind": "product",
+    "title": "China Customized HDPE Pipe Compression Couplers Equal Male Female Threaded Fittings Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/pp-compression-fittings-pipe-polypropylene-compression-fittings-equal.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/pp-compression-fittings/"
+  },
+  {
+    "source_path": "/pipes-pipe-fittings/construction-safety-scaffolding-sheet-debris.html",
+    "source_url": "https://www.yby-irrigation.com/pipes-pipe-fittings/construction-safety-scaffolding-sheet-debris.html",
+    "kind": "product",
+    "title": "China Customized Construction Safety Scaffolding Sheet Debris Mesh Fence Shade Net Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/pipes-pipe-fittings-construction-safety-scaffolding-sheet-debris.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/pipes-pipe-fittings/"
+  },
+  {
+    "source_path": "/drip-irrigation-system/farm-irrigation-system-16mm-drip-tape.html",
+    "source_url": "https://www.yby-irrigation.com/drip-irrigation-system/farm-irrigation-system-16mm-drip-tape.html",
+    "kind": "product",
+    "title": "Farm Irrigation System 16mm Drip Tape - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/drip-irrigation-system-farm-irrigation-system-16mm-drip-tape.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/drip-irrigation-system/"
+  },
+  {
+    "source_path": "/drip-irrigation-system/laser-rain-spray-watering-hose-irrigation.html",
+    "source_url": "https://www.yby-irrigation.com/drip-irrigation-system/laser-rain-spray-watering-hose-irrigation.html",
+    "kind": "product",
+    "title": "Laser Rain Spray Watering Hose Irrigation Full Kits System Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/drip-irrigation-system-laser-rain-spray-watering-hose-irrigation.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/drip-irrigation-system/"
+  },
+  {
+    "source_path": "/drip-irrigation-system/auto-watering-emitter-button-drip-irrigation.html",
+    "source_url": "https://www.yby-irrigation.com/drip-irrigation-system/auto-watering-emitter-button-drip-irrigation.html",
+    "kind": "product",
+    "title": "China Customized Auto Watering Emitter Button Drip Irrigation System Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/drip-irrigation-system-auto-watering-emitter-button-drip-irrigation.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/drip-irrigation-system/"
+  },
+  {
+    "source_path": "/drip-irrigation-system/farm-16mm-drip-irrigation-pipe-tube-hose-drip.html",
+    "source_url": "https://www.yby-irrigation.com/drip-irrigation-system/farm-16mm-drip-irrigation-pipe-tube-hose-drip.html",
+    "kind": "product",
+    "title": "China Customized Farm 16mm Drip Irrigation Pipe Tube Hose Drip Line Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/drip-irrigation-system-farm-16mm-drip-irrigation-pipe-tube-hose-drip.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/drip-irrigation-system/"
+  },
+  {
+    "source_path": "/drip-irrigation-system/32mm-pe-hose-micro-spray-tube-laser.html",
+    "source_url": "https://www.yby-irrigation.com/drip-irrigation-system/32mm-pe-hose-micro-spray-tube-laser.html",
+    "kind": "product",
+    "title": "China Customized 32mm PE Hose Micro Spray Tube Laser Irrigation Tape Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/drip-irrigation-system-32mm-pe-hose-micro-spray-tube-laser.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/drip-irrigation-system/"
+  },
+  {
+    "source_path": "/drip-irrigation-system/hdpe-drip-irrigation-pipe-line-kits-for.html",
+    "source_url": "https://www.yby-irrigation.com/drip-irrigation-system/hdpe-drip-irrigation-pipe-line-kits-for.html",
+    "kind": "product",
+    "title": "China Customized HDPE Drip Irrigation Pipe Line Kits For Papaya Irrigation System Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/drip-irrigation-system-hdpe-drip-irrigation-pipe-line-kits-for.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/drip-irrigation-system/"
+  },
+  {
+    "source_path": "/drip-irrigation-system/smart-irrigation-fertilizer-machine-with.html",
+    "source_url": "https://www.yby-irrigation.com/drip-irrigation-system/smart-irrigation-fertilizer-machine-with.html",
+    "kind": "product",
+    "title": "China Customized Smart Irrigation Fertilizer Machine With Phone App Remote Control Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/drip-irrigation-system-smart-irrigation-fertilizer-machine-with.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/drip-irrigation-system/"
+  },
+  {
+    "source_path": "/hydroponic-system/ebb-and-flow-hydroponic-tank-for-indoor.html",
+    "source_url": "https://www.yby-irrigation.com/hydroponic-system/ebb-and-flow-hydroponic-tank-for-indoor.html",
+    "kind": "product",
+    "title": "China Customized Ebb And Flow Hydroponic Tank For Indoor Greenhouse Planting Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/hydroponic-system-ebb-and-flow-hydroponic-tank-for-indoor.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/hydroponic-system/"
+  },
+  {
+    "source_path": "/hydroponic-system/dutch-bucket-plants-hydroponic-dutch-buckets.html",
+    "source_url": "https://www.yby-irrigation.com/hydroponic-system/dutch-bucket-plants-hydroponic-dutch-buckets.html",
+    "kind": "product",
+    "title": "China Customized Dutch Bucket Plants Hydroponic Dutch Buckets Dutch Bucket Hydroponic System Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/hydroponic-system-dutch-bucket-plants-hydroponic-dutch-buckets.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/hydroponic-system/"
+  },
+  {
+    "source_path": "/hydroponic-system/108-plant-sites-hydroponic-grow-kit-water.html",
+    "source_url": "https://www.yby-irrigation.com/hydroponic-system/108-plant-sites-hydroponic-grow-kit-water.html",
+    "kind": "product",
+    "title": "China Customized 108 Plant Sites Hydroponic Grow Kit Water Culture Garden Plant System Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/hydroponic-system-108-plant-sites-hydroponic-grow-kit-water.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/hydroponic-system/"
+  },
+  {
+    "source_path": "/farm-irrigation-system/ac-dc-solar-powered-pump-system-for-1-hectare.html",
+    "source_url": "https://www.yby-irrigation.com/farm-irrigation-system/ac-dc-solar-powered-pump-system-for-1-hectare.html",
+    "kind": "product",
+    "title": "China Customized AC/DC Solar-Powered Pump System For 1 Hectare Irrigation Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/farm-irrigation-system-ac-dc-solar-powered-pump-system-for-1-hectare.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/farm-irrigation-system/"
+  },
+  {
+    "source_path": "/greenhouse-roller-benches/uv-resistant-200-micron-greenhouse-plastic.html",
+    "source_url": "https://www.yby-irrigation.com/greenhouse-roller-benches/uv-resistant-200-micron-greenhouse-plastic.html",
+    "kind": "product",
+    "title": "China Customized UV Resistant 200 Micron Greenhouse Plastic Film - Durable Agricultural Covering Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/greenhouse-roller-benches-uv-resistant-200-micron-greenhouse-plastic.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/greenhouse-roller-benches/"
+  },
+  {
+    "source_path": "/geomembrane/hdpe-geomembrane-for-landfills-fish-farms.html",
+    "source_url": "https://www.yby-irrigation.com/geomembrane/hdpe-geomembrane-for-landfills-fish-farms.html",
+    "kind": "product",
+    "title": "China Customized HDPE Geomembrane For Landfills, Fish Farms, Mining & Reservoirs – Available in 0.5mm, 1mm, 1.5mm, 2mm Thicknesses Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/geomembrane-hdpe-geomembrane-for-landfills-fish-farms.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/geomembrane/"
+  },
+  {
+    "source_path": "/hydroponic-system/indoor-smart-garden-hydroponic-vertical.html",
+    "source_url": "https://www.yby-irrigation.com/hydroponic-system/indoor-smart-garden-hydroponic-vertical.html",
+    "kind": "product",
+    "title": "China Customized Indoor Smart Garden | Hydroponic Vertical Farming System For Home Manufacturers, Factory - Free Sample - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/hydroponic-system-indoor-smart-garden-hydroponic-vertical.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/hydroponic-system/"
+  },
+  {
+    "source_path": "/farm-irrigation-system/irrigation-equipment/stainless-steel-booster-pump.html",
+    "source_url": "https://www.yby-irrigation.com/farm-irrigation-system/irrigation-equipment/stainless-steel-booster-pump.html",
+    "kind": "product",
+    "title": "China Electric Booster Pump for Irrigation System Factory - Yibiyuan Water-Saving Equipment",
+    "record": "03_products/records/farm-irrigation-system-irrigation-equipment-stainless-steel-booster-pump.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export",
+    "category_path": "/farm-irrigation-system/irrigation-equipment/"
+  },
+  {
+    "source_path": "/news/introduction-to-irrigation-and-fertilization-s-53766957.html",
+    "source_url": "https://www.yby-irrigation.com/news/introduction-to-irrigation-and-fertilization-s-53766957.html",
+    "kind": "news_article",
+    "title": "Introduction To Irrigation And Fertilization Sprinkler Irrigation System - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-introduction-to-irrigation-and-fertilization-s-53766957.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/which-drip-irrigation-system-is-better-53767004.html",
+    "source_url": "https://www.yby-irrigation.com/news/which-drip-irrigation-system-is-better-53767004.html",
+    "kind": "news_article",
+    "title": "Which Drip Irrigation System Is Better? - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-which-drip-irrigation-system-is-better-53767004.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/what-are-the-advantages-of-drip-irrigation-for-53767018.html",
+    "source_url": "https://www.yby-irrigation.com/news/what-are-the-advantages-of-drip-irrigation-for-53767018.html",
+    "kind": "news_article",
+    "title": "What Are The Advantages Of Drip Irrigation For Orchard Irrigation? - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-what-are-the-advantages-of-drip-irrigation-for-53767018.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/how-to-prevent-clogging-of-pipes-and-drippers-53767034.html",
+    "source_url": "https://www.yby-irrigation.com/news/how-to-prevent-clogging-of-pipes-and-drippers-53767034.html",
+    "kind": "news_article",
+    "title": "How To Prevent Clogging Of Pipes And Drippers in A Drip Irrigation System? - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-how-to-prevent-clogging-of-pipes-and-drippers-53767034.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/how-to-maintain-drip-irrigation-system-equipme-53767062.html",
+    "source_url": "https://www.yby-irrigation.com/news/how-to-maintain-drip-irrigation-system-equipme-53767062.html",
+    "kind": "news_article",
+    "title": "How To Maintain Drip Irrigation System Equipment - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-how-to-maintain-drip-irrigation-system-equipme-53767062.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/precautions-for-the-use-of-drip-irrigation-tap-53767204.html",
+    "source_url": "https://www.yby-irrigation.com/news/precautions-for-the-use-of-drip-irrigation-tap-53767204.html",
+    "kind": "news_article",
+    "title": "Precautions For The Use Of Drip Irrigation Tape - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-precautions-for-the-use-of-drip-irrigation-tap-53767204.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/causes-of-drip-tape-burns-53767250.html",
+    "source_url": "https://www.yby-irrigation.com/news/causes-of-drip-tape-burns-53767250.html",
+    "kind": "news_article",
+    "title": "Causes Of Drip Tape Burns - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-causes-of-drip-tape-burns-53767250.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/irrigation-standard-of-drip-irrigation-belt-53767282.html",
+    "source_url": "https://www.yby-irrigation.com/news/irrigation-standard-of-drip-irrigation-belt-53767282.html",
+    "kind": "news_article",
+    "title": "Irrigation Standard Of Drip Irrigation Belt - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-irrigation-standard-of-drip-irrigation-belt-53767282.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/why-drip-irrigation-tape-is-more-water-efficie-53767328.html",
+    "source_url": "https://www.yby-irrigation.com/news/why-drip-irrigation-tape-is-more-water-efficie-53767328.html",
+    "kind": "news_article",
+    "title": "Why Drip Irrigation Tape Is More Water Efficient Than Traditional Irrigation - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-why-drip-irrigation-tape-is-more-water-efficie-53767328.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/how-to-judge-the-quality-of-drip-irrigation-be-53767339.html",
+    "source_url": "https://www.yby-irrigation.com/news/how-to-judge-the-quality-of-drip-irrigation-be-53767339.html",
+    "kind": "news_article",
+    "title": "How To Judge The Quality Of Drip Irrigation Belt - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-how-to-judge-the-quality-of-drip-irrigation-be-53767339.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/what-should-i-do-if-the-drip-irrigation-pipe-b-53767358.html",
+    "source_url": "https://www.yby-irrigation.com/news/what-should-i-do-if-the-drip-irrigation-pipe-b-53767358.html",
+    "kind": "news_article",
+    "title": "What Should I Do If The Drip Irrigation Pipe Bursts And Leaks? - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-what-should-i-do-if-the-drip-irrigation-pipe-b-53767358.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/arrangement-spacing-of-drip-irrigation-tapes-53767369.html",
+    "source_url": "https://www.yby-irrigation.com/news/arrangement-spacing-of-drip-irrigation-tapes-53767369.html",
+    "kind": "news_article",
+    "title": "Arrangement Spacing Of Drip Irrigation Tapes - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-arrangement-spacing-of-drip-irrigation-tapes-53767369.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/what-are-the-advantages-of-drip-irrigation-pip-53767390.html",
+    "source_url": "https://www.yby-irrigation.com/news/what-are-the-advantages-of-drip-irrigation-pip-53767390.html",
+    "kind": "news_article",
+    "title": "What Are The Advantages Of Drip Irrigation Pipes - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-what-are-the-advantages-of-drip-irrigation-pip-53767390.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/what-are-the-advantages-of-dropper-for-agricul-53767407.html",
+    "source_url": "https://www.yby-irrigation.com/news/what-are-the-advantages-of-dropper-for-agricul-53767407.html",
+    "kind": "news_article",
+    "title": "What Are The Advantages Of Dropper For Agricultural Irrigation - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-what-are-the-advantages-of-dropper-for-agricul-53767407.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/how-to-do-the-maintenance-of-drip-irrigation-b-53767426.html",
+    "source_url": "https://www.yby-irrigation.com/news/how-to-do-the-maintenance-of-drip-irrigation-b-53767426.html",
+    "kind": "news_article",
+    "title": "How To Do The Maintenance Of Drip Irrigation Belt - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-how-to-do-the-maintenance-of-drip-irrigation-b-53767426.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/what-problems-should-be-paid-attention-to-when-53767451.html",
+    "source_url": "https://www.yby-irrigation.com/news/what-problems-should-be-paid-attention-to-when-53767451.html",
+    "kind": "news_article",
+    "title": "What Problems Should Be Paid Attention To When Installing The Dropper Belt - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-what-problems-should-be-paid-attention-to-when-53767451.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/advantages-of-drip-irrigation-tape-53767462.html",
+    "source_url": "https://www.yby-irrigation.com/news/advantages-of-drip-irrigation-tape-53767462.html",
+    "kind": "news_article",
+    "title": "Advantages Of Drip Irrigation Tape - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-advantages-of-drip-irrigation-tape-53767462.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/how-to-choose-the-drip-irrigation-pipe-correct-53767485.html",
+    "source_url": "https://www.yby-irrigation.com/news/how-to-choose-the-drip-irrigation-pipe-correct-53767485.html",
+    "kind": "news_article",
+    "title": "How To Choose The Drip Irrigation Pipe Correctly - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-how-to-choose-the-drip-irrigation-pipe-correct-53767485.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/which-crops-are-drip-irrigation-belts-suitable-53767501.html",
+    "source_url": "https://www.yby-irrigation.com/news/which-crops-are-drip-irrigation-belts-suitable-53767501.html",
+    "kind": "news_article",
+    "title": "Which Crops Are Drip Irrigation Belts Suitable For? - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-which-crops-are-drip-irrigation-belts-suitable-53767501.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/why-do-drip-irrigation-pipes-get-clogged-53767510.html",
+    "source_url": "https://www.yby-irrigation.com/news/why-do-drip-irrigation-pipes-get-clogged-53767510.html",
+    "kind": "news_article",
+    "title": "Why Do Drip Irrigation Pipes Get Clogged? - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-why-do-drip-irrigation-pipes-get-clogged-53767510.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/benefits-of-solar-irrigation-system-58355404.html",
+    "source_url": "https://www.yby-irrigation.com/news/benefits-of-solar-irrigation-system-58355404.html",
+    "kind": "news_article",
+    "title": "Solar Irrigation System Advantages and Applications - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-benefits-of-solar-irrigation-system-58355404.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/drawing-wisdom-from-traditional-agriculture-ir-60249159.html",
+    "source_url": "https://www.yby-irrigation.com/news/drawing-wisdom-from-traditional-agriculture-ir-60249159.html",
+    "kind": "news_article",
+    "title": "Drawing Wisdom from Traditional Agriculture Irrigation Culture - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-drawing-wisdom-from-traditional-agriculture-ir-60249159.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/china-agriculture-irrigation-water-use-60249916.html",
+    "source_url": "https://www.yby-irrigation.com/news/china-agriculture-irrigation-water-use-60249916.html",
+    "kind": "news_article",
+    "title": "China Agriculture Bid Farewell To Traditional Flood Irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-china-agriculture-irrigation-water-use-60249916.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/china-makes-efforts-to-secure-irrigation-60559938.html",
+    "source_url": "https://www.yby-irrigation.com/news/china-makes-efforts-to-secure-irrigation-60559938.html",
+    "kind": "news_article",
+    "title": "China Makes Efforts To Secure Irrigation And Fight Drought - News -Yibiyuan Water-Saving Equipment Technology Co., Ltd. - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-china-makes-efforts-to-secure-irrigation-60559938.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/china-be-world-s-largest-irrigation-country-62496548.html",
+    "source_url": "https://www.yby-irrigation.com/news/china-be-world-s-largest-irrigation-country-62496548.html",
+    "kind": "news_article",
+    "title": "China Be Largest Irrigation Country - 51% Arable Farmland Irrigation Rate -Yibiyuan - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-china-be-world-s-largest-irrigation-country-62496548.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/china-helps-cabodia-agriculture-water-projects-62497233.html",
+    "source_url": "https://www.yby-irrigation.com/news/china-helps-cabodia-agriculture-water-projects-62497233.html",
+    "kind": "news_article",
+    "title": "China Provides Concessional Loans For Cabodia Water Conservancy Projects - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-china-helps-cabodia-agriculture-water-projects-62497233.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/drip-irrigation-accessories-and-tools-68868239.html",
+    "source_url": "https://www.yby-irrigation.com/news/drip-irrigation-accessories-and-tools-68868239.html",
+    "kind": "news_article",
+    "title": "Drip Irrigation Accessories And Tools - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-drip-irrigation-accessories-and-tools-68868239.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/drip-sprinkler-system-for-grass-watering-68868284.html",
+    "source_url": "https://www.yby-irrigation.com/news/drip-sprinkler-system-for-grass-watering-68868284.html",
+    "kind": "news_article",
+    "title": "Drip Sprinkler System For Grass Watering - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-drip-sprinkler-system-for-grass-watering-68868284.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/vegetable-garden-irrigation-68868328.html",
+    "source_url": "https://www.yby-irrigation.com/news/vegetable-garden-irrigation-68868328.html",
+    "kind": "news_article",
+    "title": "Vegetable Garden Irrigation - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-vegetable-garden-irrigation-68868328.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/agriculture-drip-irrigation-pipe-68868431.html",
+    "source_url": "https://www.yby-irrigation.com/news/agriculture-drip-irrigation-pipe-68868431.html",
+    "kind": "news_article",
+    "title": "Agriculture Drip Irrigation Pipe - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-agriculture-drip-irrigation-pipe-68868431.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/pvc-layflat-hose-71483677.html",
+    "source_url": "https://www.yby-irrigation.com/news/pvc-layflat-hose-71483677.html",
+    "kind": "news_article",
+    "title": "PVC Layflat Hose - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-pvc-layflat-hose-71483677.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/drip-irrigation-accessories-and-tools-71483791.html",
+    "source_url": "https://www.yby-irrigation.com/news/drip-irrigation-accessories-and-tools-71483791.html",
+    "kind": "news_article",
+    "title": "Drip Irrigation Accessories And Tools - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-drip-irrigation-accessories-and-tools-71483791.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/drip-sprinkler-system-for-grass-watering-71483830.html",
+    "source_url": "https://www.yby-irrigation.com/news/drip-sprinkler-system-for-grass-watering-71483830.html",
+    "kind": "news_article",
+    "title": "Drip Sprinkler System For Grass Watering - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-drip-sprinkler-system-for-grass-watering-71483830.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/agriculture-drip-irrigation-pipe-72631355.html",
+    "source_url": "https://www.yby-irrigation.com/news/agriculture-drip-irrigation-pipe-72631355.html",
+    "kind": "news_article",
+    "title": "Agriculture Drip Irrigation Pipe - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-agriculture-drip-irrigation-pipe-72631355.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/irrigation-water-cannon-big-rain-gun-72631378.html",
+    "source_url": "https://www.yby-irrigation.com/news/irrigation-water-cannon-big-rain-gun-72631378.html",
+    "kind": "news_article",
+    "title": "Irrigation Water Cannon Big Rain Gun - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-irrigation-water-cannon-big-rain-gun-72631378.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/agriculture-drip-irrigation-pipe-74156889.html",
+    "source_url": "https://www.yby-irrigation.com/news/agriculture-drip-irrigation-pipe-74156889.html",
+    "kind": "news_article",
+    "title": "Agriculture Drip Irrigation Pipe - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-agriculture-drip-irrigation-pipe-74156889.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/plastic-sprinkler-fittings-74156935.html",
+    "source_url": "https://www.yby-irrigation.com/news/plastic-sprinkler-fittings-74156935.html",
+    "kind": "news_article",
+    "title": "Plastic Sprinkler Fittings - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-plastic-sprinkler-fittings-74156935.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/agriculture-drip-irrigation-pipe-74533405.html",
+    "source_url": "https://www.yby-irrigation.com/news/agriculture-drip-irrigation-pipe-74533405.html",
+    "kind": "news_article",
+    "title": "Agriculture Drip Irrigation Pipe - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-agriculture-drip-irrigation-pipe-74533405.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/drip-irrigation-system-parts-74533407.html",
+    "source_url": "https://www.yby-irrigation.com/news/drip-irrigation-system-parts-74533407.html",
+    "kind": "news_article",
+    "title": "Drip Irrigation System Parts - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-drip-irrigation-system-parts-74533407.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/unlocking-agricultural-potential-the-fertigat-76025961.html",
+    "source_url": "https://www.yby-irrigation.com/news/unlocking-agricultural-potential-the-fertigat-76025961.html",
+    "kind": "news_article",
+    "title": "Unlocking Agricultural Potential: The Fertigation Revolution - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-unlocking-agricultural-potential-the-fertigat-76025961.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/advantages-of-pp-compression-fittings-compared-76144029.html",
+    "source_url": "https://www.yby-irrigation.com/news/advantages-of-pp-compression-fittings-compared-76144029.html",
+    "kind": "news_article",
+    "title": "Advantages Of PP Compression Fittings Compared To Soldered Joints - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-advantages-of-pp-compression-fittings-compared-76144029.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/dutch-bucket-hydroponics-77006064.html",
+    "source_url": "https://www.yby-irrigation.com/news/dutch-bucket-hydroponics-77006064.html",
+    "kind": "news_article",
+    "title": "Dutch Bucket Hydroponics - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-dutch-bucket-hydroponics-77006064.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/news/working-principle-and-advantages-of-dutch-barr-77006100.html",
+    "source_url": "https://www.yby-irrigation.com/news/working-principle-and-advantages-of-dutch-barr-77006100.html",
+    "kind": "news_article",
+    "title": "Working Principle And Advantages Of Dutch Barrel - News - Yibiyuan Water-Saving Equipment",
+    "record": "06_news/records/news-working-principle-and-advantages-of-dutch-barr-77006100.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/what-problems-should-be-paid-attention-to-when-66422315.html",
+    "source_url": "https://www.yby-irrigation.com/info/what-problems-should-be-paid-attention-to-when-66422315.html",
+    "kind": "industry_article",
+    "title": "What problems should be paid attention to when buying drip irrigation pipes - Knowledge - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-what-problems-should-be-paid-attention-to-when-66422315.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/why-do-drip-irrigation-belts-need-to-be-coated-66422327.html",
+    "source_url": "https://www.yby-irrigation.com/info/why-do-drip-irrigation-belts-need-to-be-coated-66422327.html",
+    "kind": "industry_article",
+    "title": "Why do drip irrigation belts need to be coated? - Knowledge - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-why-do-drip-irrigation-belts-need-to-be-coated-66422327.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/what-are-the-physical-methods-to-prevent-the-c-66422354.html",
+    "source_url": "https://www.yby-irrigation.com/info/what-are-the-physical-methods-to-prevent-the-c-66422354.html",
+    "kind": "industry_article",
+    "title": "What are the physical methods to prevent the clogging of drip irrigation belts? - Knowledge - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-what-are-the-physical-methods-to-prevent-the-c-66422354.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/drip-irrigation-pipe-connection-method-66422398.html",
+    "source_url": "https://www.yby-irrigation.com/info/drip-irrigation-pipe-connection-method-66422398.html",
+    "kind": "industry_article",
+    "title": "Drip irrigation pipe connection method - Knowledge - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-drip-irrigation-pipe-connection-method-66422398.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/reasons-for-leakage-of-drip-irrigation-belt-no-66422426.html",
+    "source_url": "https://www.yby-irrigation.com/info/reasons-for-leakage-of-drip-irrigation-belt-no-66422426.html",
+    "kind": "industry_article",
+    "title": "Reasons for leakage of drip irrigation belt nozzles - Knowledge - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-reasons-for-leakage-of-drip-irrigation-belt-no-66422426.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/key-items-for-cleaning-drip-irrigation-pipes-i-66422449.html",
+    "source_url": "https://www.yby-irrigation.com/info/key-items-for-cleaning-drip-irrigation-pipes-i-66422449.html",
+    "kind": "industry_article",
+    "title": "Key items for cleaning drip irrigation pipes in winter - Knowledge - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-key-items-for-cleaning-drip-irrigation-pipes-i-66422449.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/laying-requirements-for-drip-irrigation-tape-66422453.html",
+    "source_url": "https://www.yby-irrigation.com/info/laying-requirements-for-drip-irrigation-tape-66422453.html",
+    "kind": "industry_article",
+    "title": "Laying requirements for drip irrigation tape - Knowledge - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-laying-requirements-for-drip-irrigation-tape-66422453.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/drip-irrigation-pipes-can-control-temperature-66422469.html",
+    "source_url": "https://www.yby-irrigation.com/info/drip-irrigation-pipes-can-control-temperature-66422469.html",
+    "kind": "industry_article",
+    "title": "Drip irrigation pipes can control temperature and humidity - Knowledge - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-drip-irrigation-pipes-can-control-temperature-66422469.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/how-to-repair-cracks-in-the-outer-wall-of-the-66422494.html",
+    "source_url": "https://www.yby-irrigation.com/info/how-to-repair-cracks-in-the-outer-wall-of-the-66422494.html",
+    "kind": "industry_article",
+    "title": "How to repair cracks in the outer wall of the drip irrigation pipe - Knowledge - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-how-to-repair-cracks-in-the-outer-wall-of-the-66422494.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/what-are-the-control-methods-for-drip-irrigati-66422505.html",
+    "source_url": "https://www.yby-irrigation.com/info/what-are-the-control-methods-for-drip-irrigati-66422505.html",
+    "kind": "industry_article",
+    "title": "What are the control methods for drip irrigation? - Knowledge - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-what-are-the-control-methods-for-drip-irrigati-66422505.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/drip-irrigation-tape-short-circuit-solution-66422515.html",
+    "source_url": "https://www.yby-irrigation.com/info/drip-irrigation-tape-short-circuit-solution-66422515.html",
+    "kind": "industry_article",
+    "title": "Drip irrigation tape short circuit solution - Knowledge - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-drip-irrigation-tape-short-circuit-solution-66422515.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/precautions-for-transportation-and-storage-of-66422523.html",
+    "source_url": "https://www.yby-irrigation.com/info/precautions-for-transportation-and-storage-of-66422523.html",
+    "kind": "industry_article",
+    "title": "Precautions for transportation and storage of drip irrigation pipes - Knowledge - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-precautions-for-transportation-and-storage-of-66422523.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/heating-method-of-drip-irrigation-tape-66422551.html",
+    "source_url": "https://www.yby-irrigation.com/info/heating-method-of-drip-irrigation-tape-66422551.html",
+    "kind": "industry_article",
+    "title": "Heating method of drip irrigation tape - Knowledge - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-heating-method-of-drip-irrigation-tape-66422551.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/reasons-and-solutions-for-clogging-of-drip-irr-66422585.html",
+    "source_url": "https://www.yby-irrigation.com/info/reasons-and-solutions-for-clogging-of-drip-irr-66422585.html",
+    "kind": "industry_article",
+    "title": "Reasons and solutions for clogging of drip irrigation belt dripper - Knowledge - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-reasons-and-solutions-for-clogging-of-drip-irr-66422585.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/reasons-and-solutions-for-the-nozzle-of-drip-i-66422607.html",
+    "source_url": "https://www.yby-irrigation.com/info/reasons-and-solutions-for-the-nozzle-of-drip-i-66422607.html",
+    "kind": "industry_article",
+    "title": "Reasons and Solutions for the Nozzle of Drip Irrigation Pipes - Knowledge - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-reasons-and-solutions-for-the-nozzle-of-drip-i-66422607.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/how-to-prevent-drip-irrigation-tape-burns-66422634.html",
+    "source_url": "https://www.yby-irrigation.com/info/how-to-prevent-drip-irrigation-tape-burns-66422634.html",
+    "kind": "industry_article",
+    "title": "How to prevent drip irrigation tape burns - Knowledge - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-how-to-prevent-drip-irrigation-tape-burns-66422634.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/drip-irrigation-belt-operating-conditions-66422648.html",
+    "source_url": "https://www.yby-irrigation.com/info/drip-irrigation-belt-operating-conditions-66422648.html",
+    "kind": "industry_article",
+    "title": "Drip irrigation belt operating conditions - Knowledge - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-drip-irrigation-belt-operating-conditions-66422648.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/technical-notes-for-drip-irrigation-belt-green-66422716.html",
+    "source_url": "https://www.yby-irrigation.com/info/technical-notes-for-drip-irrigation-belt-green-66422716.html",
+    "kind": "industry_article",
+    "title": "Technical Notes for Drip Irrigation Belt Greenhouse - Knowledge - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-technical-notes-for-drip-irrigation-belt-green-66422716.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/pay-attention-to-details-when-using-drip-irrig-66422736.html",
+    "source_url": "https://www.yby-irrigation.com/info/pay-attention-to-details-when-using-drip-irrig-66422736.html",
+    "kind": "industry_article",
+    "title": "Pay attention to details when using drip irrigation pipes - Knowledge - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-pay-attention-to-details-when-using-drip-irrig-66422736.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/the-difference-between-drip-irrigation-tape-an-66422755.html",
+    "source_url": "https://www.yby-irrigation.com/info/the-difference-between-drip-irrigation-tape-an-66422755.html",
+    "kind": "industry_article",
+    "title": "What's the difference between drip irrigation tape and micro spray tape? - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-the-difference-between-drip-irrigation-tape-an-66422755.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/what-is-the-best-mulch-film-74022786.html",
+    "source_url": "https://www.yby-irrigation.com/info/what-is-the-best-mulch-film-74022786.html",
+    "kind": "industry_article",
+    "title": "What Is The Best Mulch Film - Blog - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-what-is-the-best-mulch-film-74022786.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/how-to-butt-fusion-pe-pipes-74571356.html",
+    "source_url": "https://www.yby-irrigation.com/info/how-to-butt-fusion-pe-pipes-74571356.html",
+    "kind": "industry_article",
+    "title": "How To Butt Fusion PE Pipes - Blog - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-how-to-butt-fusion-pe-pipes-74571356.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/lay-flat-hose-vs-canvas-hose-which-is-better-74915174.html",
+    "source_url": "https://www.yby-irrigation.com/info/lay-flat-hose-vs-canvas-hose-which-is-better-74915174.html",
+    "kind": "industry_article",
+    "title": "Lay-flat Hose Vs Canvas Hose, Which Is Better? - Blog - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-lay-flat-hose-vs-canvas-hose-which-is-better-74915174.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/what-is-the-difference-insect-and-shade-nets-75450128.html",
+    "source_url": "https://www.yby-irrigation.com/info/what-is-the-difference-insect-and-shade-nets-75450128.html",
+    "kind": "industry_article",
+    "title": "What is the difference insect and shade nets - Blog - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-what-is-the-difference-insect-and-shade-nets-75450128.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/what-is-pvc-layflat-hose-and-how-to-choose-it-76748954.html",
+    "source_url": "https://www.yby-irrigation.com/info/what-is-pvc-layflat-hose-and-how-to-choose-it-76748954.html",
+    "kind": "industry_article",
+    "title": "What Is PVC LayFlat Hose and How to Choose it - Blog - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-what-is-pvc-layflat-hose-and-how-to-choose-it-76748954.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/how-to-giant-pumpkin-soilless-cultivation-77793230.html",
+    "source_url": "https://www.yby-irrigation.com/info/how-to-giant-pumpkin-soilless-cultivation-77793230.html",
+    "kind": "industry_article",
+    "title": "How-to: Giant Pumpkin Soilless Cultivation - Blog - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-how-to-giant-pumpkin-soilless-cultivation-77793230.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/hydroponics-nutrient-solution-formula-77793709.html",
+    "source_url": "https://www.yby-irrigation.com/info/hydroponics-nutrient-solution-formula-77793709.html",
+    "kind": "industry_article",
+    "title": "Hydroponics Nutrient Solution Formula - Blog - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-hydroponics-nutrient-solution-formula-77793709.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/hydroponic-tomato-growing-technical-points-77795158.html",
+    "source_url": "https://www.yby-irrigation.com/info/hydroponic-tomato-growing-technical-points-77795158.html",
+    "kind": "industry_article",
+    "title": "Hydroponic Tomato Growing Technical Points - Blog - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-hydroponic-tomato-growing-technical-points-77795158.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/are-white-led-lights-useful-for-plant-growth-77883959.html",
+    "source_url": "https://www.yby-irrigation.com/info/are-white-led-lights-useful-for-plant-growth-77883959.html",
+    "kind": "industry_article",
+    "title": "Are White LED Lights Useful for Plant Growth? - Blog - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-are-white-led-lights-useful-for-plant-growth-77883959.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/what-is-a-solar-home-energy-storage-system-79680905.html",
+    "source_url": "https://www.yby-irrigation.com/info/what-is-a-solar-home-energy-storage-system-79680905.html",
+    "kind": "industry_article",
+    "title": "What is a solar home energy storage system? - Blog - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-what-is-a-solar-home-energy-storage-system-79680905.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/what-is-an-irrigation-system-81994119.html",
+    "source_url": "https://www.yby-irrigation.com/info/what-is-an-irrigation-system-81994119.html",
+    "kind": "industry_article",
+    "title": "What is an irrigation system - Irrigation system - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-what-is-an-irrigation-system-81994119.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/why-is-the-irrigation-system-important-81994965.html",
+    "source_url": "https://www.yby-irrigation.com/info/why-is-the-irrigation-system-important-81994965.html",
+    "kind": "industry_article",
+    "title": "Why is the irrigation system important irrigation system manufacturers - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-why-is-the-irrigation-system-important-81994965.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/home-lawn-irrigation-systems-a-revolutionary-82001435.html",
+    "source_url": "https://www.yby-irrigation.com/info/home-lawn-irrigation-systems-a-revolutionary-82001435.html",
+    "kind": "industry_article",
+    "title": "Home lawn irrigation systems irrigation system manufacturers - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-home-lawn-irrigation-systems-a-revolutionary-82001435.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/best-lawn-irrigation-system-the-best-way-to-k-82010372.html",
+    "source_url": "https://www.yby-irrigation.com/info/best-lawn-irrigation-system-the-best-way-to-k-82010372.html",
+    "kind": "industry_article",
+    "title": "Best Lawn Irrigation System Manufacturers - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-best-lawn-irrigation-system-the-best-way-to-k-82010372.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/automatic-lawn-irrigation-systems-the-best-s-82050779.html",
+    "source_url": "https://www.yby-irrigation.com/info/automatic-lawn-irrigation-systems-the-best-s-82050779.html",
+    "kind": "industry_article",
+    "title": "Automatic Lawn Irrigation Systems Factory | YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-automatic-lawn-irrigation-systems-the-best-s-82050779.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/how-to-install-irrigation-systems-for-lawns-82053935.html",
+    "source_url": "https://www.yby-irrigation.com/info/how-to-install-irrigation-systems-for-lawns-82053935.html",
+    "kind": "industry_article",
+    "title": "How to install irrigation systems for lawns - YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-how-to-install-irrigation-systems-for-lawns-82053935.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/is-a-lawn-irrigation-system-worth-the-investme-82182131.html",
+    "source_url": "https://www.yby-irrigation.com/info/is-a-lawn-irrigation-system-worth-the-investme-82182131.html",
+    "kind": "industry_article",
+    "title": "How Much for a Lawn Irrigation System | YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-is-a-lawn-irrigation-system-worth-the-investme-82182131.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/keep-your-lawn-beautiful-and-healthy-with-an-u-82182535.html",
+    "source_url": "https://www.yby-irrigation.com/info/keep-your-lawn-beautiful-and-healthy-with-an-u-82182535.html",
+    "kind": "industry_article",
+    "title": "underground irrigation system for lawns manufacturers | YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-keep-your-lawn-beautiful-and-healthy-with-an-u-82182535.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/lawn-sprinkler-systems-parts-product-features-82188835.html",
+    "source_url": "https://www.yby-irrigation.com/info/lawn-sprinkler-systems-parts-product-features-82188835.html",
+    "kind": "industry_article",
+    "title": "Lawn Sprinkler System Parts Manufacturers | YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-lawn-sprinkler-systems-parts-product-features-82188835.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/irrigation-systems-are-they-expensive-82191242.html",
+    "source_url": "https://www.yby-irrigation.com/info/irrigation-systems-are-they-expensive-82191242.html",
+    "kind": "industry_article",
+    "title": "Are irrigation systems expensive - YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-irrigation-systems-are-they-expensive-82191242.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/can-i-plug-pipe-lines-on-drip-irrigation-syste-82207990.html",
+    "source_url": "https://www.yby-irrigation.com/info/can-i-plug-pipe-lines-on-drip-irrigation-syste-82207990.html",
+    "kind": "industry_article",
+    "title": "Can i plug pipe lines on drip irrigation systems - YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-can-i-plug-pipe-lines-on-drip-irrigation-syste-82207990.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/tips-for-digging-proper-trench-depth-for-a-gar-82211099.html",
+    "source_url": "https://www.yby-irrigation.com/info/tips-for-digging-proper-trench-depth-for-a-gar-82211099.html",
+    "kind": "industry_article",
+    "title": "Tips for Digging Proper Trench Depth for a Garden Sprinkler System - YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-tips-for-digging-proper-trench-depth-for-a-gar-82211099.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/when-to-turn-on-your-sprinkler-system-tips-an-82221798.html",
+    "source_url": "https://www.yby-irrigation.com/info/when-to-turn-on-your-sprinkler-system-tips-an-82221798.html",
+    "kind": "industry_article",
+    "title": "When should you turn on irrigation system - YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-when-to-turn-on-your-sprinkler-system-tips-an-82221798.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/understanding-the-different-types-of-irrigatio-82221909.html",
+    "source_url": "https://www.yby-irrigation.com/info/understanding-the-different-types-of-irrigatio-82221909.html",
+    "kind": "industry_article",
+    "title": "What type of irrigation system do you use irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-understanding-the-different-types-of-irrigatio-82221909.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/knowledge-the-benefits-of-drip-system-irrigati-82224760.html",
+    "source_url": "https://www.yby-irrigation.com/info/knowledge-the-benefits-of-drip-system-irrigati-82224760.html",
+    "kind": "industry_article",
+    "title": "What is drip system irrigation | YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-knowledge-the-benefits-of-drip-system-irrigati-82224760.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/know-the-sprinkler-system-irrigation-82225937.html",
+    "source_url": "https://www.yby-irrigation.com/info/know-the-sprinkler-system-irrigation-82225937.html",
+    "kind": "industry_article",
+    "title": "What is sprinkler system irrigation | YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-know-the-sprinkler-system-irrigation-82225937.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/lawn-irrigation-system-components-a-comprehen-82275476.html",
+    "source_url": "https://www.yby-irrigation.com/info/lawn-irrigation-system-components-a-comprehen-82275476.html",
+    "kind": "industry_article",
+    "title": "lawn irrigation system components - YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-lawn-irrigation-system-components-a-comprehen-82275476.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/lawn-irrigation-system-parts-the-key-to-a-lus-82291525.html",
+    "source_url": "https://www.yby-irrigation.com/info/lawn-irrigation-system-parts-the-key-to-a-lus-82291525.html",
+    "kind": "industry_article",
+    "title": "Lawn Irrigation System Parts manufacturers | YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-lawn-irrigation-system-parts-the-key-to-a-lus-82291525.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/which-is-the-least-efficient-irrigation-method-82341040.html",
+    "source_url": "https://www.yby-irrigation.com/info/which-is-the-least-efficient-irrigation-method-82341040.html",
+    "kind": "industry_article",
+    "title": "which irrigation system is least efficient - YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-which-is-the-least-efficient-irrigation-method-82341040.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/when-to-open-your-irrigation-system-a-guide-t-82373055.html",
+    "source_url": "https://www.yby-irrigation.com/info/when-to-open-your-irrigation-system-a-guide-t-82373055.html",
+    "kind": "industry_article",
+    "title": "When to open irrigation system - YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-when-to-open-your-irrigation-system-a-guide-t-82373055.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/yby-s-lawn-irrigation-hose-the-perfect-soluti-82414390.html",
+    "source_url": "https://www.yby-irrigation.com/info/yby-s-lawn-irrigation-hose-the-perfect-soluti-82414390.html",
+    "kind": "industry_article",
+    "title": "Lawn Irrigation Hose - YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-yby-s-lawn-irrigation-hose-the-perfect-soluti-82414390.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/what-does-it-cost-to-install-an-irrigation-sys-82464914.html",
+    "source_url": "https://www.yby-irrigation.com/info/what-does-it-cost-to-install-an-irrigation-sys-82464914.html",
+    "kind": "industry_article",
+    "title": "What does it cost to install an irrigation system | YBY Irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-what-does-it-cost-to-install-an-irrigation-sys-82464914.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/creating-your-own-irrigation-system-with-yby-i-82694633.html",
+    "source_url": "https://www.yby-irrigation.com/info/creating-your-own-irrigation-system-with-yby-i-82694633.html",
+    "kind": "industry_article",
+    "title": "How to do your own irrigation system - YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-creating-your-own-irrigation-system-with-yby-i-82694633.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/installing-a-garden-irrigation-system-a-step-82741465.html",
+    "source_url": "https://www.yby-irrigation.com/info/installing-a-garden-irrigation-system-a-step-82741465.html",
+    "kind": "industry_article",
+    "title": "Installing a Garden Irrigation System – A Step-by-Step Guide with Recommendation - YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-installing-a-garden-irrigation-system-a-step-82741465.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/upgrade-your-lawn-sprinkler-system-with-yby-dr-82815057.html",
+    "source_url": "https://www.yby-irrigation.com/info/upgrade-your-lawn-sprinkler-system-with-yby-dr-82815057.html",
+    "kind": "industry_article",
+    "title": "Upgrade Your Lawn Sprinkler System with YBY Drip Irrigation - YBY Irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-upgrade-your-lawn-sprinkler-system-with-yby-dr-82815057.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/how-long-to-run-your-irrigation-system-and-why-82874059.html",
+    "source_url": "https://www.yby-irrigation.com/info/how-long-to-run-your-irrigation-system-and-why-82874059.html",
+    "kind": "industry_article",
+    "title": "How Long to Run Your Irrigation System - YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-how-long-to-run-your-irrigation-system-and-why-82874059.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/how-to-install-drip-irrigation-system-for-vege-82917117.html",
+    "source_url": "https://www.yby-irrigation.com/info/how-to-install-drip-irrigation-system-for-vege-82917117.html",
+    "kind": "industry_article",
+    "title": "How to Install Drip Irrigation System for Vegetable Garden - YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-how-to-install-drip-irrigation-system-for-vege-82917117.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/yby-irrigation-system-the-solution-for-effici-82994547.html",
+    "source_url": "https://www.yby-irrigation.com/info/yby-irrigation-system-the-solution-for-effici-82994547.html",
+    "kind": "industry_article",
+    "title": "The Solution for Efficient Drip Irrigation for a Hectare of Bamboo- YBY Irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-yby-irrigation-system-the-solution-for-effici-82994547.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/the-best-choice-for-drip-irrigation-kit-for-83024482.html",
+    "source_url": "https://www.yby-irrigation.com/info/the-best-choice-for-drip-irrigation-kit-for-83024482.html",
+    "kind": "industry_article",
+    "title": "The Best Choice for Drip Irrigation Kit for 1 Hectare Flower Farming - YBY Irrigation System - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-the-best-choice-for-drip-irrigation-kit-for-83024482.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/1-hectare-effective-solution-for-agricultural-83070015.html",
+    "source_url": "https://www.yby-irrigation.com/info/1-hectare-effective-solution-for-agricultural-83070015.html",
+    "kind": "industry_article",
+    "title": "How drip irrigation kit for 1 hectare how many acres - YBY Drip Irrigation System - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-1-hectare-effective-solution-for-agricultural-83070015.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/which-drip-irrigation-kit-is-best-for-one-hect-83112950.html",
+    "source_url": "https://www.yby-irrigation.com/info/which-drip-irrigation-kit-is-best-for-one-hect-83112950.html",
+    "kind": "industry_article",
+    "title": "Which Drip Irrigation Kit is Best for One Hectare Farmland - YBY Irrigation System - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-which-drip-irrigation-kit-is-best-for-one-hect-83112950.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/which-drip-irrigation-kit-for-1-hectare-drip-i-83140945.html",
+    "source_url": "https://www.yby-irrigation.com/info/which-drip-irrigation-kit-for-1-hectare-drip-i-83140945.html",
+    "kind": "industry_article",
+    "title": "Which Drip Irrigation Kit for 1 Hectare Drip Irrigation System - YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-which-drip-irrigation-kit-for-1-hectare-drip-i-83140945.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/upgrade-your-irrigation-system-with-yby-drip-i-83198579.html",
+    "source_url": "https://www.yby-irrigation.com/info/upgrade-your-irrigation-system-with-yby-drip-i-83198579.html",
+    "kind": "industry_article",
+    "title": "Upgrade Your Irrigation System with YBY Drip Irrigation Kit for Raised Beds - YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-upgrade-your-irrigation-system-with-yby-drip-i-83198579.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/revolutionize-your-farming-with-drip-irrigatio-83219253.html",
+    "source_url": "https://www.yby-irrigation.com/info/revolutionize-your-farming-with-drip-irrigatio-83219253.html",
+    "kind": "industry_article",
+    "title": "Revolutionize Your Farming with Drip Irrigation System - YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-revolutionize-your-farming-with-drip-irrigatio-83219253.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/upgrade-your-irrigation-system-with-yby-drip-i-83253773.html",
+    "source_url": "https://www.yby-irrigation.com/info/upgrade-your-irrigation-system-with-yby-drip-i-83253773.html",
+    "kind": "industry_article",
+    "title": "Upgrade Your Irrigation System with YBY Drip Irrigation Kits for Optimal Farming - YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-upgrade-your-irrigation-system-with-yby-drip-i-83253773.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/enhancing-the-yield-of-maize-crop-with-yby-dri-84524488.html",
+    "source_url": "https://www.yby-irrigation.com/info/enhancing-the-yield-of-maize-crop-with-yby-dri-84524488.html",
+    "kind": "industry_article",
+    "title": "Enhancing the yield of maize crop with YBY drip irrigation system | YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-enhancing-the-yield-of-maize-crop-with-yby-dri-84524488.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/upgrade-your-irrigation-system-with-yby-automa-84565239.html",
+    "source_url": "https://www.yby-irrigation.com/info/upgrade-your-irrigation-system-with-yby-automa-84565239.html",
+    "kind": "industry_article",
+    "title": "Upgrade Your Irrigation System with at a Fraction of the Cost -YBY Automated Drip Irrigation System - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-upgrade-your-irrigation-system-with-yby-automa-84565239.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/yby-drip-irrigation-system-making-gardening-84596097.html",
+    "source_url": "https://www.yby-irrigation.com/info/yby-drip-irrigation-system-making-gardening-84596097.html",
+    "kind": "industry_article",
+    "title": "Best diy drip irrigation system Making Gardening Easy and Efficient | YBY Irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-yby-drip-irrigation-system-making-gardening-84596097.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/yby-irrigation-the-future-of-farming-with-6m-84621719.html",
+    "source_url": "https://www.yby-irrigation.com/info/yby-irrigation-the-future-of-farming-with-6m-84621719.html",
+    "kind": "industry_article",
+    "title": "The Future of Farming with 6mm Irrigation Pipe - YBY Irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-yby-irrigation-the-future-of-farming-with-6m-84621719.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/yby-irrigation-the-perfect-diy-plant-drip-sy-84649842.html",
+    "source_url": "https://www.yby-irrigation.com/info/yby-irrigation-the-perfect-diy-plant-drip-sy-84649842.html",
+    "kind": "industry_article",
+    "title": "The Perfect DIY Plant Drip System Solution - YBY Irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-yby-irrigation-the-perfect-diy-plant-drip-sy-84649842.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/discover-the-benefits-of-yby-irrigation-micro-84685173.html",
+    "source_url": "https://www.yby-irrigation.com/info/discover-the-benefits-of-yby-irrigation-micro-84685173.html",
+    "kind": "industry_article",
+    "title": "Discover the benefits of YBY Irrigation Micro Automatic Drip Irrigation Kit - YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-discover-the-benefits-of-yby-irrigation-micro-84685173.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/yby-micro-drip-irrigation-system-the-best-so-84722700.html",
+    "source_url": "https://www.yby-irrigation.com/info/yby-micro-drip-irrigation-system-the-best-so-84722700.html",
+    "kind": "industry_article",
+    "title": "The Best Solution for Efficient Gardening - YBY Micro Drip Irrigation System - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-yby-micro-drip-irrigation-system-the-best-so-84722700.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/micro-irrigation-pipe-revolutionizing-micro-i-84752873.html",
+    "source_url": "https://www.yby-irrigation.com/info/micro-irrigation-pipe-revolutionizing-micro-i-84752873.html",
+    "kind": "industry_article",
+    "title": "Revolutionizing Micro Irrigation with Quality Pipes - YBY Irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-micro-irrigation-pipe-revolutionizing-micro-i-84752873.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/benefits-of-using-yby-drip-irrigation-micro-sp-84806033.html",
+    "source_url": "https://www.yby-irrigation.com/info/benefits-of-using-yby-drip-irrigation-micro-sp-84806033.html",
+    "kind": "industry_article",
+    "title": "Benefits of Using YBY Drip Irrigation Micro Sprayers for Efficient Farming - YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-benefits-of-using-yby-drip-irrigation-micro-sp-84806033.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/efficient-sprinkle-irrigation-systems-introdu-84908382.html",
+    "source_url": "https://www.yby-irrigation.com/info/efficient-sprinkle-irrigation-systems-introdu-84908382.html",
+    "kind": "industry_article",
+    "title": "Efficient Sprinkle Irrigation Systems: Introducing YBY for Optimal Crop Growth - YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-efficient-sprinkle-irrigation-systems-introdu-84908382.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/sprinkle-system-of-irrigation-empowering-sust-84992060.html",
+    "source_url": "https://www.yby-irrigation.com/info/sprinkle-system-of-irrigation-empowering-sust-84992060.html",
+    "kind": "industry_article",
+    "title": "Sprinkle System of Irrigation: Empowering Sustainable Farming and Enhanced Crop Growth - Blog - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-sprinkle-system-of-irrigation-empowering-sust-84992060.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/revolutionize-your-farming-with-yby-hydroponic-85042047.html",
+    "source_url": "https://www.yby-irrigation.com/info/revolutionize-your-farming-with-yby-hydroponic-85042047.html",
+    "kind": "industry_article",
+    "title": "YBY Hydroponics System Kit: Embrace Vertical Farming for Sustainable Crop Success - YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-revolutionize-your-farming-with-yby-hydroponic-85042047.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/diy-vertical-hydroponic-garden-made-easy-with-85134461.html",
+    "source_url": "https://www.yby-irrigation.com/info/diy-vertical-hydroponic-garden-made-easy-with-85134461.html",
+    "kind": "industry_article",
+    "title": "DIY Vertical Hydroponic Garden: Grow with YBY Hydroponic Tower - YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-diy-vertical-hydroponic-garden-made-easy-with-85134461.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/elevate-your-gardening-with-yby-hydro-garden-t-85190032.html",
+    "source_url": "https://www.yby-irrigation.com/info/elevate-your-gardening-with-yby-hydro-garden-t-85190032.html",
+    "kind": "industry_article",
+    "title": "YBY Hydro Garden Tower: Elevate Your Urban Gardening for Sustainable Delights - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-elevate-your-gardening-with-yby-hydro-garden-t-85190032.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/maximize-crop-success-with-yby-hydroponics-far-85271287.html",
+    "source_url": "https://www.yby-irrigation.com/info/maximize-crop-success-with-yby-hydroponics-far-85271287.html",
+    "kind": "industry_article",
+    "title": "YBY Hydroponics Farming System: Maximize Crop Success with Sustainable Innovation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-maximize-crop-success-with-yby-hydroponics-far-85271287.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/optimize-your-greenhouse-efficiency-with-yby-r-85316549.html",
+    "source_url": "https://www.yby-irrigation.com/info/optimize-your-greenhouse-efficiency-with-yby-r-85316549.html",
+    "kind": "industry_article",
+    "title": "YBY Rolling Benches: Maximizing Greenhouse Efficiency for Elevated Growth - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-optimize-your-greenhouse-efficiency-with-yby-r-85316549.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/enhance-your-greenhouse-productivity-with-yby-85356458.html",
+    "source_url": "https://www.yby-irrigation.com/info/enhance-your-greenhouse-productivity-with-yby-85356458.html",
+    "kind": "industry_article",
+    "title": "YBY Ebb and Flow Rolling Benches: Elevate Greenhouse Productivity with Innovative Solutions - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-enhance-your-greenhouse-productivity-with-yby-85356458.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/boost-efficiency-in-your-commercial-greenhouse-85395263.html",
+    "source_url": "https://www.yby-irrigation.com/info/boost-efficiency-in-your-commercial-greenhouse-85395263.html",
+    "kind": "industry_article",
+    "title": "Crop in Commercial Greenhouse with Commercial Greenhouse Rolling Benches | YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-boost-efficiency-in-your-commercial-greenhouse-85395263.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/yby-drip-irrigation-system-nurturing-mature-t-85431008.html",
+    "source_url": "https://www.yby-irrigation.com/info/yby-drip-irrigation-system-nurturing-mature-t-85431008.html",
+    "kind": "industry_article",
+    "title": "Nurture Your Mature Trees with Precision: YBY Drip Irrigation System - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-yby-drip-irrigation-system-nurturing-mature-t-85431008.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/optimize-greenhouse-space-with-yby-greenhouse-85482292.html",
+    "source_url": "https://www.yby-irrigation.com/info/optimize-greenhouse-space-with-yby-greenhouse-85482292.html",
+    "kind": "industry_article",
+    "title": "Optimizing Space and Efficiency for Enhanced Plant Growth|YBY Greenhouse Rolling Bench System - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-optimize-greenhouse-space-with-yby-greenhouse-85482292.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/elevate-your-cultivation-with-yby-rolling-benc-85510486.html",
+    "source_url": "https://www.yby-irrigation.com/info/elevate-your-cultivation-with-yby-rolling-benc-85510486.html",
+    "kind": "industry_article",
+    "title": "YBY Rolling Benches for Growing: Space-Saving Solutions for Elevated Cultivation Efficiency - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-elevate-your-cultivation-with-yby-rolling-benc-85510486.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/yby-ebb-and-flood-benches-elevate-cultivation-85533232.html",
+    "source_url": "https://www.yby-irrigation.com/info/yby-ebb-and-flood-benches-elevate-cultivation-85533232.html",
+    "kind": "industry_article",
+    "title": "Ebb and Flood Benches - Hydroponic Excellence for Elevated Plant Growth | YBY irrigation - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-yby-ebb-and-flood-benches-elevate-cultivation-85533232.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  },
+  {
+    "source_path": "/info/guide-to-installing-farmland-drip-irrigation-98353748.html",
+    "source_url": "https://www.yby-irrigation.com/info/guide-to-installing-farmland-drip-irrigation-98353748.html",
+    "kind": "industry_article",
+    "title": "Guide to Installing Farmland Drip Irrigation Systems and Connecting Drip Tape - Blog - Yibiyuan Water-Saving Equipment",
+    "record": "05_knowledge/records/info-guide-to-installing-farmland-drip-irrigation-98353748.html.json",
+    "target_route_policy": "preserve_existing_valid_route",
+    "review_status": "not_reviewed_in_this_export"
+  }
+]

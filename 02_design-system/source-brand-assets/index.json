@@ -1,0 +1,51 @@
+[
+  {
+    "source_url": "https://www.yby-irrigation.com/uploads/202236577/logo202202251348068548076.png",
+    "file": "02_design-system/source-brand-assets/logo202202251348068548076.webp",
+    "sha256": "41ec2768bcc17351f3f119bac53acf16c67aa1d19f8d845d6b606bb402c93c0d",
+    "bytes": 5532,
+    "role": "public_source_asset_not_final_vi_variant"
+  },
+  {
+    "source_url": "https://www.yby-irrigation.com/uploads/36577/favicon.ico",
+    "file": "02_design-system/source-brand-assets/favicon.ico",
+    "sha256": "1d01dda597d9c5d104f36cc76a2bb7fb35e2eafe6fbc112a297392a401df6423",
+    "bytes": 2191,
+    "role": "public_source_asset_not_final_vi_variant"
+  },
+  {
+    "source_url": "https://www.yby-irrigation.com/uploads/36577/banner/20241230110528fa55c.jpg",
+    "file": "02_design-system/source-brand-assets/20241230110528fa55c.jpg",
+    "sha256": "b42cfbf4343e7448a6026367e2e1e439f2496b60f24b497b61e21d9fb74cfa81",
+    "bytes": 136814,
+    "role": "public_source_asset_not_final_vi_variant"
+  },
+  {
+    "source_url": "https://www.yby-irrigation.com/uploads/202236577/ImgScroll/ba202202210913190427764.jpg",
+    "file": "02_design-system/source-brand-assets/ba202202210913190427764.webp",
+    "sha256": "7bf0b158bdecd64a7ef10337dbd5d597eb39367e73c2f0b0d98a6d45fadded4c",
+    "bytes": 154580,
+    "role": "public_source_asset_not_final_vi_variant"
+  },
+  {
+    "source_url": "https://www.yby-irrigation.com/uploads/202236577/ImgScroll/ba202203011001045023713.jpg",
+    "file": "02_design-system/source-brand-assets/ba202203011001045023713.jpg",
+    "sha256": "38f32aa055ddcdb1ee3719bf60f726a4a40082763dd65ec95eb9b0576b9b463a",
+    "bytes": 201669,
+    "role": "public_source_asset_not_final_vi_variant"
+  },
+  {
+    "source_url": "https://www.yby-irrigation.com/uploads/202336577/ImgScroll/ba2fcfae5f-48ae-43c9-a301-796a56e5f84b.jpg",
+    "file": "02_design-system/source-brand-assets/ba2fcfae5f-48ae-43c9-a301-796a56e5f84b.jpg",
+    "sha256": "d12d70ad626fcd6c4b02e4759260d45ec64353a6ce3853ffb836e9486b0f39fc",
+    "bytes": 256217,
+    "role": "public_source_asset_not_final_vi_variant"
+  },
+  {
+    "source_url": "https://www.yby-irrigation.com/uploads/202236577/ImgScroll/ba202202251037179496489.jpg",
+    "file": "02_design-system/source-brand-assets/ba202202251037179496489.webp",
+    "sha256": "7836da7bca3bc7c01f785e1d53b90a8f71a20bcd019f7124433941aff1282ffa",
+    "bytes": 245774,
+    "role": "public_source_asset_not_final_vi_variant"
+  }
+]

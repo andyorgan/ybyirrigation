@@ -1,0 +1,80 @@
+[
+  {
+    "path": "/drip-irrigation-system",
+    "name": "Drip Irrigation System",
+    "parent_path": "",
+    "record": "03_products/categories/drip-irrigation-system.json"
+  },
+  {
+    "path": "/micro-irrigation-system",
+    "name": "Micro Irrigation System",
+    "parent_path": "",
+    "record": "03_products/categories/micro-irrigation-system.json"
+  },
+  {
+    "path": "/spray-irrigation",
+    "name": "Sprinkler Irrigation System",
+    "parent_path": "",
+    "record": "03_products/categories/spray-irrigation.json"
+  },
+  {
+    "path": "/irrigation-filters",
+    "name": "Irrigation Filters",
+    "parent_path": "",
+    "record": "03_products/categories/irrigation-filters.json"
+  },
+  {
+    "path": "/hydroponic-system",
+    "name": "Hydroponic Grow System",
+    "parent_path": "",
+    "record": "03_products/categories/hydroponic-system.json"
+  },
+  {
+    "path": "/greenhouse-roller-benches",
+    "name": "Greenhouse Rolling Benches",
+    "parent_path": "",
+    "record": "03_products/categories/greenhouse-roller-benches.json"
+  },
+  {
+    "path": "/pipes-pipe-fittings",
+    "name": "Pipes & Pipe Fittings",
+    "parent_path": "",
+    "record": "03_products/categories/pipes-pipe-fittings.json"
+  },
+  {
+    "path": "/irrigation-parts",
+    "name": "Irrigation Parts",
+    "parent_path": "",
+    "record": "03_products/categories/irrigation-parts.json"
+  },
+  {
+    "path": "/farm-irrigation-system",
+    "name": "Farm Irrigation System",
+    "parent_path": "",
+    "record": "03_products/categories/farm-irrigation-system.json"
+  },
+  {
+    "path": "/garden-watering",
+    "name": "Garden Watering System",
+    "parent_path": "",
+    "record": "03_products/categories/garden-watering.json"
+  },
+  {
+    "path": "/farm-irrigation-system/irrigation-equipment",
+    "name": "Other Irrigation Equipment",
+    "parent_path": "/farm-irrigation-system/",
+    "record": "03_products/categories/farm-irrigation-system-irrigation-equipment.json"
+  },
+  {
+    "path": "/pp-compression-fittings",
+    "name": "PP Compression Fittings",
+    "parent_path": "",
+    "record": "03_products/categories/pp-compression-fittings.json"
+  },
+  {
+    "path": "/geomembrane",
+    "name": "Geomembrane",
+    "parent_path": "",
+    "record": "03_products/categories/geomembrane.json"
+  }
+]

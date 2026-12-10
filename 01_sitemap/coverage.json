@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "source": "https://www.yby-irrigation.com",
+  "snapshot_date": "2026-12-09",
+  "sitemap_urls": 255,
+  "records": 255,
+  "sitemap_path_coverage": "255/255 normalized paths",
+  "by_kind": {
+    "home": 1,
+    "about": 1,
+    "contact": 1,
+    "news_index": 1,
+    "industry_index": 1,
+    "products_index": 1,
+    "category": 13,
+    "product": 105,
+    "news_article": 43,
+    "industry_article": 88
+  },
+  "source_tables": 86,
+  "unique_images": 1486,
+  "image_source_urls": 1554,
+  "unique_videos": 48,
+  "video_source_urls": 49,
+  "brand_assets": 7,
+  "recorded_bug_statuses": {
+    "VERIFY": 20,
+    "OPEN": 2,
+    "FIXED-TESTED": 6
+  },
+  "limitations": [
+    "Public sitemap snapshot only; not all backend data or unpublished pages",
+    "No guarantee of complete model/SKU coverage or current product claims",
+    "Raw HTML, scripts, forms, verification metadata, private configuration and bulk media binaries excluded",
+    "Media source URLs may change; full media files retained in original private workspace",
+    "Original source text and tables are not independent technical validation"
+  ]
+}

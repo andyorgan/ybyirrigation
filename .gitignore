@@ -1,0 +1,11 @@
+# Public content only
+.env
+.env.*
+*.sql
+*.zip
+*.tar
+*.gz
+*.mp4
+*.log
+local-secrets/
+wp-config.php
