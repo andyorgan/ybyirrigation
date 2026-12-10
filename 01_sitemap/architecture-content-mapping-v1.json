@@ -1,0 +1,2431 @@
+{
+  "version": "1.0",
+  "status": "planning_candidates_only",
+  "legacy_categories": [
+    {
+      "path": "/drip-irrigation-system",
+      "name": "Drip Irrigation System",
+      "parent_path": "",
+      "record": "03_products/categories/drip-irrigation-system.json",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ]
+    },
+    {
+      "path": "/micro-irrigation-system",
+      "name": "Micro Irrigation System",
+      "parent_path": "",
+      "record": "03_products/categories/micro-irrigation-system.json",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ]
+    },
+    {
+      "path": "/spray-irrigation",
+      "name": "Sprinkler Irrigation System",
+      "parent_path": "",
+      "record": "03_products/categories/spray-irrigation.json",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ]
+    },
+    {
+      "path": "/irrigation-filters",
+      "name": "Irrigation Filters",
+      "parent_path": "",
+      "record": "03_products/categories/irrigation-filters.json",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ]
+    },
+    {
+      "path": "/hydroponic-system",
+      "name": "Hydroponic Grow System",
+      "parent_path": "",
+      "record": "03_products/categories/hydroponic-system.json",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ]
+    },
+    {
+      "path": "/greenhouse-roller-benches",
+      "name": "Greenhouse Rolling Benches",
+      "parent_path": "",
+      "record": "03_products/categories/greenhouse-roller-benches.json",
+      "domain_candidates": [
+        "agriculture"
+      ]
+    },
+    {
+      "path": "/pipes-pipe-fittings",
+      "name": "Pipes & Pipe Fittings",
+      "parent_path": "",
+      "record": "03_products/categories/pipes-pipe-fittings.json",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ]
+    },
+    {
+      "path": "/irrigation-parts",
+      "name": "Irrigation Parts",
+      "parent_path": "",
+      "record": "03_products/categories/irrigation-parts.json",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ]
+    },
+    {
+      "path": "/farm-irrigation-system",
+      "name": "Farm Irrigation System",
+      "parent_path": "",
+      "record": "03_products/categories/farm-irrigation-system.json",
+      "domain_candidates": [
+        "agriculture"
+      ]
+    },
+    {
+      "path": "/garden-watering",
+      "name": "Garden Watering System",
+      "parent_path": "",
+      "record": "03_products/categories/garden-watering.json",
+      "domain_candidates": [
+        "landscape"
+      ]
+    },
+    {
+      "path": "/farm-irrigation-system/irrigation-equipment",
+      "name": "Other Irrigation Equipment",
+      "parent_path": "/farm-irrigation-system/",
+      "record": "03_products/categories/farm-irrigation-system-irrigation-equipment.json",
+      "domain_candidates": [
+        "agriculture"
+      ]
+    },
+    {
+      "path": "/pp-compression-fittings",
+      "name": "PP Compression Fittings",
+      "parent_path": "",
+      "record": "03_products/categories/pp-compression-fittings.json",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ]
+    },
+    {
+      "path": "/geomembrane",
+      "name": "Geomembrane",
+      "parent_path": "",
+      "record": "03_products/categories/geomembrane.json",
+      "domain_candidates": [
+        "protection"
+      ]
+    }
+  ],
+  "legacy_products": [
+    {
+      "source_path": "/drip-irrigation-system/precision-irrigation-drip-tape.html",
+      "record": "03_products/records/drip-irrigation-system-precision-irrigation-drip-tape.html.json",
+      "legacy_category": "/drip-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/drip-irrigation-system/inline-drip-irrigation-pipe.html",
+      "record": "03_products/records/drip-irrigation-system-inline-drip-irrigation-pipe.html.json",
+      "legacy_category": "/drip-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/drip-irrigation-system/adjustable-drip-irrigation-emitters.html",
+      "record": "03_products/records/drip-irrigation-system-adjustable-drip-irrigation-emitters.html.json",
+      "legacy_category": "/drip-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/drip-irrigation-system/labyrinth-drip-irrigation-pipe.html",
+      "record": "03_products/records/drip-irrigation-system-labyrinth-drip-irrigation-pipe.html.json",
+      "legacy_category": "/drip-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/drip-irrigation-system/integrated-fertilizer-irrigation-system.html",
+      "record": "03_products/records/drip-irrigation-system-integrated-fertilizer-irrigation-system.html.json",
+      "legacy_category": "/drip-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/drip-irrigation-system/automatic-fertiliser-applicator-machine.html",
+      "record": "03_products/records/drip-irrigation-system-automatic-fertiliser-applicator-machine.html.json",
+      "legacy_category": "/drip-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/micro-irrigation-system/arrow-dripper-micro-irrigation.html",
+      "record": "03_products/records/micro-irrigation-system-arrow-dripper-micro-irrigation.html.json",
+      "legacy_category": "/micro-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/micro-irrigation-system/inline-pressure-compensating-dripper-line.html",
+      "record": "03_products/records/micro-irrigation-system-inline-pressure-compensating-dripper-line.html.json",
+      "legacy_category": "/micro-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/micro-irrigation-system/4-way-atomizing-micro-sprinkler.html",
+      "record": "03_products/records/micro-irrigation-system-4-way-atomizing-micro-sprinkler.html.json",
+      "legacy_category": "/micro-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/micro-irrigation-system/micro-rain-pipe-irrigation.html",
+      "record": "03_products/records/micro-irrigation-system-micro-rain-pipe-irrigation.html.json",
+      "legacy_category": "/micro-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/spray-irrigation/overhead-sprinkler-irrigation.html",
+      "record": "03_products/records/spray-irrigation-overhead-sprinkler-irrigation.html.json",
+      "legacy_category": "/spray-irrigation/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/spray-irrigation/sprinkler-irrigation-on-spike.html",
+      "record": "03_products/records/spray-irrigation-sprinkler-irrigation-on-spike.html.json",
+      "legacy_category": "/spray-irrigation/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/spray-irrigation/refractive-sprinkler-irrigation.html",
+      "record": "03_products/records/spray-irrigation-refractive-sprinkler-irrigation.html.json",
+      "legacy_category": "/spray-irrigation/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/spray-irrigation/atomizing-micro-sprinklers-on-spike.html",
+      "record": "03_products/records/spray-irrigation-atomizing-micro-sprinklers-on-spike.html.json",
+      "legacy_category": "/spray-irrigation/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/spray-irrigation/micro-rotary-sprinkler-irrigation.html",
+      "record": "03_products/records/spray-irrigation-micro-rotary-sprinkler-irrigation.html.json",
+      "legacy_category": "/spray-irrigation/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/irrigation-filters/irrigation-filter-system.html",
+      "record": "03_products/records/irrigation-filters-irrigation-filter-system.html.json",
+      "legacy_category": "/irrigation-filters/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/irrigation-filters/drip-irrigation-screen-filter.html",
+      "record": "03_products/records/irrigation-filters-drip-irrigation-screen-filter.html.json",
+      "legacy_category": "/irrigation-filters/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/irrigation-filters/sand-filter-system.html",
+      "record": "03_products/records/irrigation-filters-sand-filter-system.html.json",
+      "legacy_category": "/irrigation-filters/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/irrigation-filters/disc-filters-for-irrigation.html",
+      "record": "03_products/records/irrigation-filters-disc-filters-for-irrigation.html.json",
+      "legacy_category": "/irrigation-filters/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/irrigation-filters/irrigation-backwash-filters.html",
+      "record": "03_products/records/irrigation-filters-irrigation-backwash-filters.html.json",
+      "legacy_category": "/irrigation-filters/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/hydroponic-system/vertical-hydroponic-tower-gardening.html",
+      "record": "03_products/records/hydroponic-system-vertical-hydroponic-tower-gardening.html.json",
+      "legacy_category": "/hydroponic-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/hydroponic-system/rotary-hydroponic-planter-tower.html",
+      "record": "03_products/records/hydroponic-system-rotary-hydroponic-planter-tower.html.json",
+      "legacy_category": "/hydroponic-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/greenhouse-roller-benches/two-tier-indoor-grow-rack.html",
+      "record": "03_products/records/greenhouse-roller-benches-two-tier-indoor-grow-rack.html.json",
+      "legacy_category": "/greenhouse-roller-benches/",
+      "domain_candidates": [
+        "agriculture"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/greenhouse-roller-benches/abs-4x8-flood-tray.html",
+      "record": "03_products/records/greenhouse-roller-benches-abs-4x8-flood-tray.html.json",
+      "legacy_category": "/greenhouse-roller-benches/",
+      "domain_candidates": [
+        "agriculture"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/greenhouse-roller-benches/sliding-growing-flood-table.html",
+      "record": "03_products/records/greenhouse-roller-benches-sliding-growing-flood-table.html.json",
+      "legacy_category": "/greenhouse-roller-benches/",
+      "domain_candidates": [
+        "agriculture"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/pipes-pipe-fittings/hdpe-pipes-for-irrigation.html",
+      "record": "03_products/records/pipes-pipe-fittings-hdpe-pipes-for-irrigation.html.json",
+      "legacy_category": "/pipes-pipe-fittings/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/pipes-pipe-fittings/flat-irrigation-distribution-pipes.html",
+      "record": "03_products/records/pipes-pipe-fittings-flat-irrigation-distribution-pipes.html.json",
+      "legacy_category": "/pipes-pipe-fittings/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/pipes-pipe-fittings/layflat-capillary-hoses.html",
+      "record": "03_products/records/pipes-pipe-fittings-layflat-capillary-hoses.html.json",
+      "legacy_category": "/pipes-pipe-fittings/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/pipes-pipe-fittings/drip-hose-connectors.html",
+      "record": "03_products/records/pipes-pipe-fittings-drip-hose-connectors.html.json",
+      "legacy_category": "/pipes-pipe-fittings/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/pipes-pipe-fittings/irrigation-pipe-tee-joints.html",
+      "record": "03_products/records/pipes-pipe-fittings-irrigation-pipe-tee-joints.html.json",
+      "legacy_category": "/pipes-pipe-fittings/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/pipes-pipe-fittings/irrigation-pe-pipe-elbows.html",
+      "record": "03_products/records/pipes-pipe-fittings-irrigation-pe-pipe-elbows.html.json",
+      "legacy_category": "/pipes-pipe-fittings/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/pipes-pipe-fittings/bypass-valves-for-irrigation-pipes.html",
+      "record": "03_products/records/pipes-pipe-fittings-bypass-valves-for-irrigation-pipes.html.json",
+      "legacy_category": "/pipes-pipe-fittings/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/pipes-pipe-fittings/pe-straight-connectors.html",
+      "record": "03_products/records/pipes-pipe-fittings-pe-straight-connectors.html.json",
+      "legacy_category": "/pipes-pipe-fittings/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/irrigation-parts/auto-venturi-fertilizer-injectors.html",
+      "record": "03_products/records/irrigation-parts-auto-venturi-fertilizer-injectors.html.json",
+      "legacy_category": "/irrigation-parts/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/irrigation-parts/pe-pipe-punchers.html",
+      "record": "03_products/records/irrigation-parts-pe-pipe-punchers.html.json",
+      "legacy_category": "/irrigation-parts/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/irrigation-parts/pvc-ball-valves-for-irrigation.html",
+      "record": "03_products/records/irrigation-parts-pvc-ball-valves-for-irrigation.html.json",
+      "legacy_category": "/irrigation-parts/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/irrigation-parts/capillary-sprinkler-hose.html",
+      "record": "03_products/records/irrigation-parts-capillary-sprinkler-hose.html.json",
+      "legacy_category": "/irrigation-parts/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/irrigation-parts/drip-pressure-regulator.html",
+      "record": "03_products/records/irrigation-parts-drip-pressure-regulator.html.json",
+      "legacy_category": "/irrigation-parts/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/pipes-pipe-fittings/irrigation-pipe-end-closures.html",
+      "record": "03_products/records/pipes-pipe-fittings-irrigation-pipe-end-closures.html.json",
+      "legacy_category": "/pipes-pipe-fittings/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/greenhouse-roller-benches/hydroponic-greenhouse-rolling-bench-system.html",
+      "record": "03_products/records/greenhouse-roller-benches-hydroponic-greenhouse-rolling-bench-system.html.json",
+      "legacy_category": "/greenhouse-roller-benches/",
+      "domain_candidates": [
+        "agriculture"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/greenhouse-roller-benches/greenhouse-rolling-benches-for-growing.html",
+      "record": "03_products/records/greenhouse-roller-benches-greenhouse-rolling-benches-for-growing.html.json",
+      "legacy_category": "/greenhouse-roller-benches/",
+      "domain_candidates": [
+        "agriculture"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/hydroponic-system/6-tier-stacking-planter-tower.html",
+      "record": "03_products/records/hydroponic-system-6-tier-stacking-planter-tower.html.json",
+      "legacy_category": "/hydroponic-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/hydroponic-system/dutch-bucket-hydroponic-system.html",
+      "record": "03_products/records/hydroponic-system-dutch-bucket-hydroponic-system.html.json",
+      "legacy_category": "/hydroponic-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/hydroponic-system/4-tier-hydroponic-garden-kit-with-led-lights.html",
+      "record": "03_products/records/hydroponic-system-4-tier-hydroponic-garden-kit-with-led-lights.html.json",
+      "legacy_category": "/hydroponic-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/hydroponic-system/led-hydroponic-grow-kit.html",
+      "record": "03_products/records/hydroponic-system-led-hydroponic-grow-kit.html.json",
+      "legacy_category": "/hydroponic-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/hydroponic-system/12-planter-smart-garden-with-led.html",
+      "record": "03_products/records/hydroponic-system-12-planter-smart-garden-with-led.html.json",
+      "legacy_category": "/hydroponic-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/hydroponic-system/10-tier-vertical-hydroponic-garden.html",
+      "record": "03_products/records/hydroponic-system-10-tier-vertical-hydroponic-garden.html.json",
+      "legacy_category": "/hydroponic-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/drip-irrigation-system/arrow-drippers-for-garden-irrigation.html",
+      "record": "03_products/records/drip-irrigation-system-arrow-drippers-for-garden-irrigation.html.json",
+      "legacy_category": "/drip-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/drip-irrigation-system/button-dripper-irrigation-system.html",
+      "record": "03_products/records/drip-irrigation-system-button-dripper-irrigation-system.html.json",
+      "legacy_category": "/drip-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/drip-irrigation-system/drip-fertigation-system.html",
+      "record": "03_products/records/drip-irrigation-system-drip-fertigation-system.html.json",
+      "legacy_category": "/drip-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/pipes-pipe-fittings/poly-pipe-irrigation.html",
+      "record": "03_products/records/pipes-pipe-fittings-poly-pipe-irrigation.html.json",
+      "legacy_category": "/pipes-pipe-fittings/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/spray-irrigation/sprinkler-hose-with-holes.html",
+      "record": "03_products/records/spray-irrigation-sprinkler-hose-with-holes.html.json",
+      "legacy_category": "/spray-irrigation/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/greenhouse-roller-benches/growing-rack-with-hydro-tray.html",
+      "record": "03_products/records/greenhouse-roller-benches-growing-rack-with-hydro-tray.html.json",
+      "legacy_category": "/greenhouse-roller-benches/",
+      "domain_candidates": [
+        "agriculture"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/pipes-pipe-fittings/lay-flat-hose-pipe.html",
+      "record": "03_products/records/pipes-pipe-fittings-lay-flat-hose-pipe.html.json",
+      "legacy_category": "/pipes-pipe-fittings/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/drip-irrigation-system/16mm-micro-drip-line-tubing.html",
+      "record": "03_products/records/drip-irrigation-system-16mm-micro-drip-line-tubing.html.json",
+      "legacy_category": "/drip-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/farm-irrigation-system/farm-sprinkler-system.html",
+      "record": "03_products/records/farm-irrigation-system-farm-sprinkler-system.html.json",
+      "legacy_category": "/farm-irrigation-system/",
+      "domain_candidates": [
+        "agriculture"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/farm-irrigation-system/farm-drip-irrigation-system-design.html",
+      "record": "03_products/records/farm-irrigation-system-farm-drip-irrigation-system-design.html.json",
+      "legacy_category": "/farm-irrigation-system/",
+      "domain_candidates": [
+        "agriculture"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/spray-irrigation/plastic-impact-sprinklers.html",
+      "record": "03_products/records/spray-irrigation-plastic-impact-sprinklers.html.json",
+      "legacy_category": "/spray-irrigation/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/spray-irrigation/rain-gun-irrigation-sprinklers.html",
+      "record": "03_products/records/spray-irrigation-rain-gun-irrigation-sprinklers.html.json",
+      "legacy_category": "/spray-irrigation/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/drip-irrigation-system/drip-irrigation-tubing.html",
+      "record": "03_products/records/drip-irrigation-system-drip-irrigation-tubing.html.json",
+      "legacy_category": "/drip-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/spray-irrigation/impact-rain-gun-sprinkler-system.html",
+      "record": "03_products/records/spray-irrigation-impact-rain-gun-sprinkler-system.html.json",
+      "legacy_category": "/spray-irrigation/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/drip-irrigation-system/drip-irrigation-kit-for-1-hectare.html",
+      "record": "03_products/records/drip-irrigation-system-drip-irrigation-kit-for-1-hectare.html.json",
+      "legacy_category": "/drip-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/garden-watering/360-automatic-sprinklers-for-lawn.html",
+      "record": "03_products/records/garden-watering-360-automatic-sprinklers-for-lawn.html.json",
+      "legacy_category": "/garden-watering/",
+      "domain_candidates": [
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/spray-irrigation/120-degree-oscillating-sprinklers.html",
+      "record": "03_products/records/spray-irrigation-120-degree-oscillating-sprinklers.html.json",
+      "legacy_category": "/spray-irrigation/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/farm-irrigation-system/rain-hose-irrigation.html",
+      "record": "03_products/records/farm-irrigation-system-rain-hose-irrigation.html.json",
+      "legacy_category": "/farm-irrigation-system/",
+      "domain_candidates": [
+        "agriculture"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/pipes-pipe-fittings/lightweight-fabric-hose.html",
+      "record": "03_products/records/pipes-pipe-fittings-lightweight-fabric-hose.html.json",
+      "legacy_category": "/pipes-pipe-fittings/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/drip-irrigation-system/trickle-drip-irrigation-tape.html",
+      "record": "03_products/records/drip-irrigation-system-trickle-drip-irrigation-tape.html.json",
+      "legacy_category": "/drip-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/garden-watering/garden-watering-kit.html",
+      "record": "03_products/records/garden-watering-garden-watering-kit.html.json",
+      "legacy_category": "/garden-watering/",
+      "domain_candidates": [
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/garden-watering/patio-misting-system.html",
+      "record": "03_products/records/garden-watering-patio-misting-system.html.json",
+      "legacy_category": "/garden-watering/",
+      "domain_candidates": [
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/garden-watering/expandable-garden-hose.html",
+      "record": "03_products/records/garden-watering-expandable-garden-hose.html.json",
+      "legacy_category": "/garden-watering/",
+      "domain_candidates": [
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/garden-watering/magic-hose-50-100ft.html",
+      "record": "03_products/records/garden-watering-magic-hose-50-100ft.html.json",
+      "legacy_category": "/garden-watering/",
+      "domain_candidates": [
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/farm-irrigation-system/solar-irrigation-system.html",
+      "record": "03_products/records/farm-irrigation-system-solar-irrigation-system.html.json",
+      "legacy_category": "/farm-irrigation-system/",
+      "domain_candidates": [
+        "agriculture"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/pipes-pipe-fittings/sprinkler-fittings.html",
+      "record": "03_products/records/pipes-pipe-fittings-sprinkler-fittings.html.json",
+      "legacy_category": "/pipes-pipe-fittings/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/micro-irrigation-system/micro-jet-irrigation.html",
+      "record": "03_products/records/micro-irrigation-system-micro-jet-irrigation.html.json",
+      "legacy_category": "/micro-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/drip-irrigation-system/drip-system-parts.html",
+      "record": "03_products/records/drip-irrigation-system-drip-system-parts.html.json",
+      "legacy_category": "/drip-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/drip-irrigation-system/components-of-drip-irrigation-system.html",
+      "record": "03_products/records/drip-irrigation-system-components-of-drip-irrigation-system.html.json",
+      "legacy_category": "/drip-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/hydroponic-system/aeroponic-tower-garden.html",
+      "record": "03_products/records/hydroponic-system-aeroponic-tower-garden.html.json",
+      "legacy_category": "/hydroponic-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/pipes-pipe-fittings/agricultural-mulch-film.html",
+      "record": "03_products/records/pipes-pipe-fittings-agricultural-mulch-film.html.json",
+      "legacy_category": "/pipes-pipe-fittings/",
+      "domain_candidates": [
+        "protection",
+        "agriculture"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/pipes-pipe-fittings/sun-shade-net.html",
+      "record": "03_products/records/pipes-pipe-fittings-sun-shade-net.html.json",
+      "legacy_category": "/pipes-pipe-fittings/",
+      "domain_candidates": [
+        "protection",
+        "agriculture"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/pipes-pipe-fittings/greenhouse-shade-cloth.html",
+      "record": "03_products/records/pipes-pipe-fittings-greenhouse-shade-cloth.html.json",
+      "legacy_category": "/pipes-pipe-fittings/",
+      "domain_candidates": [
+        "protection",
+        "agriculture"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/spray-irrigation/big-rain-gun-water-irrigation-cannon.html",
+      "record": "03_products/records/spray-irrigation-big-rain-gun-water-irrigation-cannon.html.json",
+      "legacy_category": "/spray-irrigation/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/farm-irrigation-system/agriculture-drip-irrigation-pipe.html",
+      "record": "03_products/records/farm-irrigation-system-agriculture-drip-irrigation-pipe.html.json",
+      "legacy_category": "/farm-irrigation-system/",
+      "domain_candidates": [
+        "agriculture"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/drip-irrigation-system/drip-irrigation-for-tomatoes.html",
+      "record": "03_products/records/drip-irrigation-system-drip-irrigation-for-tomatoes.html.json",
+      "legacy_category": "/drip-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/pipes-pipe-fittings/black-plastic-weed-barrier.html",
+      "record": "03_products/records/pipes-pipe-fittings-black-plastic-weed-barrier.html.json",
+      "legacy_category": "/pipes-pipe-fittings/",
+      "domain_candidates": [
+        "protection",
+        "agriculture"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/drip-irrigation-system/vegetable-garden-irrigation.html",
+      "record": "03_products/records/drip-irrigation-system-vegetable-garden-irrigation.html.json",
+      "legacy_category": "/drip-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/garden-watering/drip-sprinkler-system.html",
+      "record": "03_products/records/garden-watering-drip-sprinkler-system.html.json",
+      "legacy_category": "/garden-watering/",
+      "domain_candidates": [
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/pipes-pipe-fittings/drip-irrigation-accessories.html",
+      "record": "03_products/records/pipes-pipe-fittings-drip-irrigation-accessories.html.json",
+      "legacy_category": "/pipes-pipe-fittings/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/pipes-pipe-fittings/pvc-layflat-hose.html",
+      "record": "03_products/records/pipes-pipe-fittings-pvc-layflat-hose.html.json",
+      "legacy_category": "/pipes-pipe-fittings/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/pp-compression-fittings/pipe-polypropylene-compression-fittings-equal.html",
+      "record": "03_products/records/pp-compression-fittings-pipe-polypropylene-compression-fittings-equal.html.json",
+      "legacy_category": "/pp-compression-fittings/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/pipes-pipe-fittings/construction-safety-scaffolding-sheet-debris.html",
+      "record": "03_products/records/pipes-pipe-fittings-construction-safety-scaffolding-sheet-debris.html.json",
+      "legacy_category": "/pipes-pipe-fittings/",
+      "domain_candidates": [
+        "protection",
+        "agriculture"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/drip-irrigation-system/farm-irrigation-system-16mm-drip-tape.html",
+      "record": "03_products/records/drip-irrigation-system-farm-irrigation-system-16mm-drip-tape.html.json",
+      "legacy_category": "/drip-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/drip-irrigation-system/laser-rain-spray-watering-hose-irrigation.html",
+      "record": "03_products/records/drip-irrigation-system-laser-rain-spray-watering-hose-irrigation.html.json",
+      "legacy_category": "/drip-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/drip-irrigation-system/auto-watering-emitter-button-drip-irrigation.html",
+      "record": "03_products/records/drip-irrigation-system-auto-watering-emitter-button-drip-irrigation.html.json",
+      "legacy_category": "/drip-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/drip-irrigation-system/farm-16mm-drip-irrigation-pipe-tube-hose-drip.html",
+      "record": "03_products/records/drip-irrigation-system-farm-16mm-drip-irrigation-pipe-tube-hose-drip.html.json",
+      "legacy_category": "/drip-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/drip-irrigation-system/32mm-pe-hose-micro-spray-tube-laser.html",
+      "record": "03_products/records/drip-irrigation-system-32mm-pe-hose-micro-spray-tube-laser.html.json",
+      "legacy_category": "/drip-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/drip-irrigation-system/hdpe-drip-irrigation-pipe-line-kits-for.html",
+      "record": "03_products/records/drip-irrigation-system-hdpe-drip-irrigation-pipe-line-kits-for.html.json",
+      "legacy_category": "/drip-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/drip-irrigation-system/smart-irrigation-fertilizer-machine-with.html",
+      "record": "03_products/records/drip-irrigation-system-smart-irrigation-fertilizer-machine-with.html.json",
+      "legacy_category": "/drip-irrigation-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/hydroponic-system/ebb-and-flow-hydroponic-tank-for-indoor.html",
+      "record": "03_products/records/hydroponic-system-ebb-and-flow-hydroponic-tank-for-indoor.html.json",
+      "legacy_category": "/hydroponic-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/hydroponic-system/dutch-bucket-plants-hydroponic-dutch-buckets.html",
+      "record": "03_products/records/hydroponic-system-dutch-bucket-plants-hydroponic-dutch-buckets.html.json",
+      "legacy_category": "/hydroponic-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/hydroponic-system/108-plant-sites-hydroponic-grow-kit-water.html",
+      "record": "03_products/records/hydroponic-system-108-plant-sites-hydroponic-grow-kit-water.html.json",
+      "legacy_category": "/hydroponic-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/farm-irrigation-system/ac-dc-solar-powered-pump-system-for-1-hectare.html",
+      "record": "03_products/records/farm-irrigation-system-ac-dc-solar-powered-pump-system-for-1-hectare.html.json",
+      "legacy_category": "/farm-irrigation-system/",
+      "domain_candidates": [
+        "agriculture"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/greenhouse-roller-benches/uv-resistant-200-micron-greenhouse-plastic.html",
+      "record": "03_products/records/greenhouse-roller-benches-uv-resistant-200-micron-greenhouse-plastic.html.json",
+      "legacy_category": "/greenhouse-roller-benches/",
+      "domain_candidates": [
+        "protection",
+        "agriculture"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/geomembrane/hdpe-geomembrane-for-landfills-fish-farms.html",
+      "record": "03_products/records/geomembrane-hdpe-geomembrane-for-landfills-fish-farms.html.json",
+      "legacy_category": "/geomembrane/",
+      "domain_candidates": [
+        "protection"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/hydroponic-system/indoor-smart-garden-hydroponic-vertical.html",
+      "record": "03_products/records/hydroponic-system-indoor-smart-garden-hydroponic-vertical.html.json",
+      "legacy_category": "/hydroponic-system/",
+      "domain_candidates": [
+        "agriculture",
+        "landscape"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    },
+    {
+      "source_path": "/farm-irrigation-system/irrigation-equipment/stainless-steel-booster-pump.html",
+      "record": "03_products/records/farm-irrigation-system-irrigation-equipment-stainless-steel-booster-pump.html.json",
+      "legacy_category": "/farm-irrigation-system/irrigation-equipment/",
+      "domain_candidates": [
+        "agriculture"
+      ],
+      "disposition": "preserve_existing_url_until_review",
+      "model_match_status": "requires_verified_catalog_mapping; no automatic deletion or SKU merge"
+    }
+  ],
+  "article_link_candidates": [
+    {
+      "source_path": "/info/what-problems-should-be-paid-attention-to-when-66422315.html",
+      "record": "05_knowledge/records/info-what-problems-should-be-paid-attention-to-when-66422315.html.json",
+      "title": "What problems should be paid attention to when buying drip irrigation pipes - Knowledge - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/inline-drip-irrigation-pipe.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/why-do-drip-irrigation-belts-need-to-be-coated-66422327.html",
+      "record": "05_knowledge/records/info-why-do-drip-irrigation-belts-need-to-be-coated-66422327.html.json",
+      "title": "Why do drip irrigation belts need to be coated? - Knowledge - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/precision-irrigation-drip-tape.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/what-are-the-physical-methods-to-prevent-the-c-66422354.html",
+      "record": "05_knowledge/records/info-what-are-the-physical-methods-to-prevent-the-c-66422354.html.json",
+      "title": "What are the physical methods to prevent the clogging of drip irrigation belts? - Knowledge - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/precision-irrigation-drip-tape.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/drip-irrigation-pipe-connection-method-66422398.html",
+      "record": "05_knowledge/records/info-drip-irrigation-pipe-connection-method-66422398.html.json",
+      "title": "Drip irrigation pipe connection method - Knowledge - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/inline-drip-irrigation-pipe.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/reasons-for-leakage-of-drip-irrigation-belt-no-66422426.html",
+      "record": "05_knowledge/records/info-reasons-for-leakage-of-drip-irrigation-belt-no-66422426.html.json",
+      "title": "Reasons for leakage of drip irrigation belt nozzles - Knowledge - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/precision-irrigation-drip-tape.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/key-items-for-cleaning-drip-irrigation-pipes-i-66422449.html",
+      "record": "05_knowledge/records/info-key-items-for-cleaning-drip-irrigation-pipes-i-66422449.html.json",
+      "title": "Key items for cleaning drip irrigation pipes in winter - Knowledge - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/inline-drip-irrigation-pipe.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/laying-requirements-for-drip-irrigation-tape-66422453.html",
+      "record": "05_knowledge/records/info-laying-requirements-for-drip-irrigation-tape-66422453.html.json",
+      "title": "Laying requirements for drip irrigation tape - Knowledge - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/precision-irrigation-drip-tape.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/drip-irrigation-pipes-can-control-temperature-66422469.html",
+      "record": "05_knowledge/records/info-drip-irrigation-pipes-can-control-temperature-66422469.html.json",
+      "title": "Drip irrigation pipes can control temperature and humidity - Knowledge - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/inline-drip-irrigation-pipe.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/how-to-repair-cracks-in-the-outer-wall-of-the-66422494.html",
+      "record": "05_knowledge/records/info-how-to-repair-cracks-in-the-outer-wall-of-the-66422494.html.json",
+      "title": "How to repair cracks in the outer wall of the drip irrigation pipe - Knowledge - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/inline-drip-irrigation-pipe.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/what-are-the-control-methods-for-drip-irrigati-66422505.html",
+      "record": "05_knowledge/records/info-what-are-the-control-methods-for-drip-irrigati-66422505.html.json",
+      "title": "What are the control methods for drip irrigation? - Knowledge - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/drip-irrigation-tape-short-circuit-solution-66422515.html",
+      "record": "05_knowledge/records/info-drip-irrigation-tape-short-circuit-solution-66422515.html.json",
+      "title": "Drip irrigation tape short circuit solution - Knowledge - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/precision-irrigation-drip-tape.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/precautions-for-transportation-and-storage-of-66422523.html",
+      "record": "05_knowledge/records/info-precautions-for-transportation-and-storage-of-66422523.html.json",
+      "title": "Precautions for transportation and storage of drip irrigation pipes - Knowledge - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/inline-drip-irrigation-pipe.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/heating-method-of-drip-irrigation-tape-66422551.html",
+      "record": "05_knowledge/records/info-heating-method-of-drip-irrigation-tape-66422551.html.json",
+      "title": "Heating method of drip irrigation tape - Knowledge - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/precision-irrigation-drip-tape.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/reasons-and-solutions-for-clogging-of-drip-irr-66422585.html",
+      "record": "05_knowledge/records/info-reasons-and-solutions-for-clogging-of-drip-irr-66422585.html.json",
+      "title": "Reasons and solutions for clogging of drip irrigation belt dripper - Knowledge - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/precision-irrigation-drip-tape.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/reasons-and-solutions-for-the-nozzle-of-drip-i-66422607.html",
+      "record": "05_knowledge/records/info-reasons-and-solutions-for-the-nozzle-of-drip-i-66422607.html.json",
+      "title": "Reasons and Solutions for the Nozzle of Drip Irrigation Pipes - Knowledge - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/inline-drip-irrigation-pipe.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/how-to-prevent-drip-irrigation-tape-burns-66422634.html",
+      "record": "05_knowledge/records/info-how-to-prevent-drip-irrigation-tape-burns-66422634.html.json",
+      "title": "How to prevent drip irrigation tape burns - Knowledge - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/precision-irrigation-drip-tape.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/drip-irrigation-belt-operating-conditions-66422648.html",
+      "record": "05_knowledge/records/info-drip-irrigation-belt-operating-conditions-66422648.html.json",
+      "title": "Drip irrigation belt operating conditions - Knowledge - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/precision-irrigation-drip-tape.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/technical-notes-for-drip-irrigation-belt-green-66422716.html",
+      "record": "05_knowledge/records/info-technical-notes-for-drip-irrigation-belt-green-66422716.html.json",
+      "title": "Technical Notes for Drip Irrigation Belt Greenhouse - Knowledge - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/precision-irrigation-drip-tape.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/pay-attention-to-details-when-using-drip-irrig-66422736.html",
+      "record": "05_knowledge/records/info-pay-attention-to-details-when-using-drip-irrig-66422736.html.json",
+      "title": "Pay attention to details when using drip irrigation pipes - Knowledge - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/inline-drip-irrigation-pipe.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/the-difference-between-drip-irrigation-tape-an-66422755.html",
+      "record": "05_knowledge/records/info-the-difference-between-drip-irrigation-tape-an-66422755.html.json",
+      "title": "What's the difference between drip irrigation tape and micro spray tape? - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/precision-irrigation-drip-tape.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/what-is-the-best-mulch-film-74022786.html",
+      "record": "05_knowledge/records/info-what-is-the-best-mulch-film-74022786.html.json",
+      "title": "What Is The Best Mulch Film - Blog - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/pipes-pipe-fittings/agricultural-mulch-film.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/how-to-butt-fusion-pe-pipes-74571356.html",
+      "record": "05_knowledge/records/info-how-to-butt-fusion-pe-pipes-74571356.html.json",
+      "title": "How To Butt Fusion PE Pipes - Blog - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/pipes-pipe-fittings/hdpe-pipes-for-irrigation.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/lay-flat-hose-vs-canvas-hose-which-is-better-74915174.html",
+      "record": "05_knowledge/records/info-lay-flat-hose-vs-canvas-hose-which-is-better-74915174.html.json",
+      "title": "Lay-flat Hose Vs Canvas Hose, Which Is Better? - Blog - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/pipes-pipe-fittings/lay-flat-hose-pipe.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/what-is-the-difference-insect-and-shade-nets-75450128.html",
+      "record": "05_knowledge/records/info-what-is-the-difference-insect-and-shade-nets-75450128.html.json",
+      "title": "What is the difference insect and shade nets - Blog - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/pipes-pipe-fittings/sun-shade-net.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/what-is-pvc-layflat-hose-and-how-to-choose-it-76748954.html",
+      "record": "05_knowledge/records/info-what-is-pvc-layflat-hose-and-how-to-choose-it-76748954.html.json",
+      "title": "What Is PVC LayFlat Hose and How to Choose it - Blog - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/pipes-pipe-fittings/pvc-layflat-hose.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/how-to-giant-pumpkin-soilless-cultivation-77793230.html",
+      "record": "05_knowledge/records/info-how-to-giant-pumpkin-soilless-cultivation-77793230.html.json",
+      "title": "How-to: Giant Pumpkin Soilless Cultivation - Blog - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/hydroponic-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/hydroponics-nutrient-solution-formula-77793709.html",
+      "record": "05_knowledge/records/info-hydroponics-nutrient-solution-formula-77793709.html.json",
+      "title": "Hydroponics Nutrient Solution Formula - Blog - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/hydroponic-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/hydroponic-tomato-growing-technical-points-77795158.html",
+      "record": "05_knowledge/records/info-hydroponic-tomato-growing-technical-points-77795158.html.json",
+      "title": "Hydroponic Tomato Growing Technical Points - Blog - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/hydroponic-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/are-white-led-lights-useful-for-plant-growth-77883959.html",
+      "record": "05_knowledge/records/info-are-white-led-lights-useful-for-plant-growth-77883959.html.json",
+      "title": "Are White LED Lights Useful for Plant Growth? - Blog - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [],
+      "status": "manual_review_no_forced_link"
+    },
+    {
+      "source_path": "/info/what-is-a-solar-home-energy-storage-system-79680905.html",
+      "record": "05_knowledge/records/info-what-is-a-solar-home-energy-storage-system-79680905.html.json",
+      "title": "What is a solar home energy storage system? - Blog - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [],
+      "status": "manual_review_no_forced_link"
+    },
+    {
+      "source_path": "/info/what-is-an-irrigation-system-81994119.html",
+      "record": "05_knowledge/records/info-what-is-an-irrigation-system-81994119.html.json",
+      "title": "What is an irrigation system - Irrigation system - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/solutions/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/why-is-the-irrigation-system-important-81994965.html",
+      "record": "05_knowledge/records/info-why-is-the-irrigation-system-important-81994965.html.json",
+      "title": "Why is the irrigation system important irrigation system manufacturers - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/solutions/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/home-lawn-irrigation-systems-a-revolutionary-82001435.html",
+      "record": "05_knowledge/records/info-home-lawn-irrigation-systems-a-revolutionary-82001435.html.json",
+      "title": "Home lawn irrigation systems irrigation system manufacturers - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/garden-watering/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/best-lawn-irrigation-system-the-best-way-to-k-82010372.html",
+      "record": "05_knowledge/records/info-best-lawn-irrigation-system-the-best-way-to-k-82010372.html.json",
+      "title": "Best Lawn Irrigation System Manufacturers - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/garden-watering/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/automatic-lawn-irrigation-systems-the-best-s-82050779.html",
+      "record": "05_knowledge/records/info-automatic-lawn-irrigation-systems-the-best-s-82050779.html.json",
+      "title": "Automatic Lawn Irrigation Systems Factory | YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/garden-watering/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/how-to-install-irrigation-systems-for-lawns-82053935.html",
+      "record": "05_knowledge/records/info-how-to-install-irrigation-systems-for-lawns-82053935.html.json",
+      "title": "How to install irrigation systems for lawns - YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/garden-watering/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/is-a-lawn-irrigation-system-worth-the-investme-82182131.html",
+      "record": "05_knowledge/records/info-is-a-lawn-irrigation-system-worth-the-investme-82182131.html.json",
+      "title": "How Much for a Lawn Irrigation System | YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/garden-watering/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/keep-your-lawn-beautiful-and-healthy-with-an-u-82182535.html",
+      "record": "05_knowledge/records/info-keep-your-lawn-beautiful-and-healthy-with-an-u-82182535.html.json",
+      "title": "underground irrigation system for lawns manufacturers | YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/garden-watering/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/lawn-sprinkler-systems-parts-product-features-82188835.html",
+      "record": "05_knowledge/records/info-lawn-sprinkler-systems-parts-product-features-82188835.html.json",
+      "title": "Lawn Sprinkler System Parts Manufacturers | YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/garden-watering/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/irrigation-systems-are-they-expensive-82191242.html",
+      "record": "05_knowledge/records/info-irrigation-systems-are-they-expensive-82191242.html.json",
+      "title": "Are irrigation systems expensive - YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/solutions/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/can-i-plug-pipe-lines-on-drip-irrigation-syste-82207990.html",
+      "record": "05_knowledge/records/info-can-i-plug-pipe-lines-on-drip-irrigation-syste-82207990.html.json",
+      "title": "Can i plug pipe lines on drip irrigation systems - YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/tips-for-digging-proper-trench-depth-for-a-gar-82211099.html",
+      "record": "05_knowledge/records/info-tips-for-digging-proper-trench-depth-for-a-gar-82211099.html.json",
+      "title": "Tips for Digging Proper Trench Depth for a Garden Sprinkler System - YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/spray-irrigation/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/when-to-turn-on-your-sprinkler-system-tips-an-82221798.html",
+      "record": "05_knowledge/records/info-when-to-turn-on-your-sprinkler-system-tips-an-82221798.html.json",
+      "title": "When should you turn on irrigation system - YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/solutions/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/understanding-the-different-types-of-irrigatio-82221909.html",
+      "record": "05_knowledge/records/info-understanding-the-different-types-of-irrigatio-82221909.html.json",
+      "title": "What type of irrigation system do you use irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/solutions/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/knowledge-the-benefits-of-drip-system-irrigati-82224760.html",
+      "record": "05_knowledge/records/info-knowledge-the-benefits-of-drip-system-irrigati-82224760.html.json",
+      "title": "What is drip system irrigation | YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/know-the-sprinkler-system-irrigation-82225937.html",
+      "record": "05_knowledge/records/info-know-the-sprinkler-system-irrigation-82225937.html.json",
+      "title": "What is sprinkler system irrigation | YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/spray-irrigation/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/lawn-irrigation-system-components-a-comprehen-82275476.html",
+      "record": "05_knowledge/records/info-lawn-irrigation-system-components-a-comprehen-82275476.html.json",
+      "title": "lawn irrigation system components - YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/garden-watering/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/lawn-irrigation-system-parts-the-key-to-a-lus-82291525.html",
+      "record": "05_knowledge/records/info-lawn-irrigation-system-parts-the-key-to-a-lus-82291525.html.json",
+      "title": "Lawn Irrigation System Parts manufacturers | YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/garden-watering/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/which-is-the-least-efficient-irrigation-method-82341040.html",
+      "record": "05_knowledge/records/info-which-is-the-least-efficient-irrigation-method-82341040.html.json",
+      "title": "which irrigation system is least efficient - YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/solutions/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/when-to-open-your-irrigation-system-a-guide-t-82373055.html",
+      "record": "05_knowledge/records/info-when-to-open-your-irrigation-system-a-guide-t-82373055.html.json",
+      "title": "When to open irrigation system - YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/solutions/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/yby-s-lawn-irrigation-hose-the-perfect-soluti-82414390.html",
+      "record": "05_knowledge/records/info-yby-s-lawn-irrigation-hose-the-perfect-soluti-82414390.html.json",
+      "title": "Lawn Irrigation Hose - YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/garden-watering/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/what-does-it-cost-to-install-an-irrigation-sys-82464914.html",
+      "record": "05_knowledge/records/info-what-does-it-cost-to-install-an-irrigation-sys-82464914.html.json",
+      "title": "What does it cost to install an irrigation system | YBY Irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/solutions/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/creating-your-own-irrigation-system-with-yby-i-82694633.html",
+      "record": "05_knowledge/records/info-creating-your-own-irrigation-system-with-yby-i-82694633.html.json",
+      "title": "How to do your own irrigation system - YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/solutions/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/installing-a-garden-irrigation-system-a-step-82741465.html",
+      "record": "05_knowledge/records/info-installing-a-garden-irrigation-system-a-step-82741465.html.json",
+      "title": "Installing a Garden Irrigation System – A Step-by-Step Guide with Recommendation - YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/garden-watering/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/upgrade-your-lawn-sprinkler-system-with-yby-dr-82815057.html",
+      "record": "05_knowledge/records/info-upgrade-your-lawn-sprinkler-system-with-yby-dr-82815057.html.json",
+      "title": "Upgrade Your Lawn Sprinkler System with YBY Drip Irrigation - YBY Irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/how-long-to-run-your-irrigation-system-and-why-82874059.html",
+      "record": "05_knowledge/records/info-how-long-to-run-your-irrigation-system-and-why-82874059.html.json",
+      "title": "How Long to Run Your Irrigation System - YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/solutions/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/how-to-install-drip-irrigation-system-for-vege-82917117.html",
+      "record": "05_knowledge/records/info-how-to-install-drip-irrigation-system-for-vege-82917117.html.json",
+      "title": "How to Install Drip Irrigation System for Vegetable Garden - YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/yby-irrigation-system-the-solution-for-effici-82994547.html",
+      "record": "05_knowledge/records/info-yby-irrigation-system-the-solution-for-effici-82994547.html.json",
+      "title": "The Solution for Efficient Drip Irrigation for a Hectare of Bamboo- YBY Irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/the-best-choice-for-drip-irrigation-kit-for-83024482.html",
+      "record": "05_knowledge/records/info-the-best-choice-for-drip-irrigation-kit-for-83024482.html.json",
+      "title": "The Best Choice for Drip Irrigation Kit for 1 Hectare Flower Farming - YBY Irrigation System - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/1-hectare-effective-solution-for-agricultural-83070015.html",
+      "record": "05_knowledge/records/info-1-hectare-effective-solution-for-agricultural-83070015.html.json",
+      "title": "How drip irrigation kit for 1 hectare how many acres - YBY Drip Irrigation System - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/which-drip-irrigation-kit-is-best-for-one-hect-83112950.html",
+      "record": "05_knowledge/records/info-which-drip-irrigation-kit-is-best-for-one-hect-83112950.html.json",
+      "title": "Which Drip Irrigation Kit is Best for One Hectare Farmland - YBY Irrigation System - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/which-drip-irrigation-kit-for-1-hectare-drip-i-83140945.html",
+      "record": "05_knowledge/records/info-which-drip-irrigation-kit-for-1-hectare-drip-i-83140945.html.json",
+      "title": "Which Drip Irrigation Kit for 1 Hectare Drip Irrigation System - YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/upgrade-your-irrigation-system-with-yby-drip-i-83198579.html",
+      "record": "05_knowledge/records/info-upgrade-your-irrigation-system-with-yby-drip-i-83198579.html.json",
+      "title": "Upgrade Your Irrigation System with YBY Drip Irrigation Kit for Raised Beds - YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/revolutionize-your-farming-with-drip-irrigatio-83219253.html",
+      "record": "05_knowledge/records/info-revolutionize-your-farming-with-drip-irrigatio-83219253.html.json",
+      "title": "Revolutionize Your Farming with Drip Irrigation System - YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/upgrade-your-irrigation-system-with-yby-drip-i-83253773.html",
+      "record": "05_knowledge/records/info-upgrade-your-irrigation-system-with-yby-drip-i-83253773.html.json",
+      "title": "Upgrade Your Irrigation System with YBY Drip Irrigation Kits for Optimal Farming - YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/enhancing-the-yield-of-maize-crop-with-yby-dri-84524488.html",
+      "record": "05_knowledge/records/info-enhancing-the-yield-of-maize-crop-with-yby-dri-84524488.html.json",
+      "title": "Enhancing the yield of maize crop with YBY drip irrigation system | YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/upgrade-your-irrigation-system-with-yby-automa-84565239.html",
+      "record": "05_knowledge/records/info-upgrade-your-irrigation-system-with-yby-automa-84565239.html.json",
+      "title": "Upgrade Your Irrigation System with at a Fraction of the Cost -YBY Automated Drip Irrigation System - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/yby-drip-irrigation-system-making-gardening-84596097.html",
+      "record": "05_knowledge/records/info-yby-drip-irrigation-system-making-gardening-84596097.html.json",
+      "title": "Best diy drip irrigation system Making Gardening Easy and Efficient | YBY Irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/yby-irrigation-the-future-of-farming-with-6m-84621719.html",
+      "record": "05_knowledge/records/info-yby-irrigation-the-future-of-farming-with-6m-84621719.html.json",
+      "title": "The Future of Farming with 6mm Irrigation Pipe - YBY Irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [],
+      "status": "manual_review_no_forced_link"
+    },
+    {
+      "source_path": "/info/yby-irrigation-the-perfect-diy-plant-drip-sy-84649842.html",
+      "record": "05_knowledge/records/info-yby-irrigation-the-perfect-diy-plant-drip-sy-84649842.html.json",
+      "title": "The Perfect DIY Plant Drip System Solution - YBY Irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [],
+      "status": "manual_review_no_forced_link"
+    },
+    {
+      "source_path": "/info/discover-the-benefits-of-yby-irrigation-micro-84685173.html",
+      "record": "05_knowledge/records/info-discover-the-benefits-of-yby-irrigation-micro-84685173.html.json",
+      "title": "Discover the benefits of YBY Irrigation Micro Automatic Drip Irrigation Kit - YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/yby-micro-drip-irrigation-system-the-best-so-84722700.html",
+      "record": "05_knowledge/records/info-yby-micro-drip-irrigation-system-the-best-so-84722700.html.json",
+      "title": "The Best Solution for Efficient Gardening - YBY Micro Drip Irrigation System - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/micro-irrigation-pipe-revolutionizing-micro-i-84752873.html",
+      "record": "05_knowledge/records/info-micro-irrigation-pipe-revolutionizing-micro-i-84752873.html.json",
+      "title": "Revolutionizing Micro Irrigation with Quality Pipes - YBY Irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [],
+      "status": "manual_review_no_forced_link"
+    },
+    {
+      "source_path": "/info/benefits-of-using-yby-drip-irrigation-micro-sp-84806033.html",
+      "record": "05_knowledge/records/info-benefits-of-using-yby-drip-irrigation-micro-sp-84806033.html.json",
+      "title": "Benefits of Using YBY Drip Irrigation Micro Sprayers for Efficient Farming - YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/micro-irrigation-system/micro-jet-irrigation.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/efficient-sprinkle-irrigation-systems-introdu-84908382.html",
+      "record": "05_knowledge/records/info-efficient-sprinkle-irrigation-systems-introdu-84908382.html.json",
+      "title": "Efficient Sprinkle Irrigation Systems: Introducing YBY for Optimal Crop Growth - YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/spray-irrigation/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/sprinkle-system-of-irrigation-empowering-sust-84992060.html",
+      "record": "05_knowledge/records/info-sprinkle-system-of-irrigation-empowering-sust-84992060.html.json",
+      "title": "Sprinkle System of Irrigation: Empowering Sustainable Farming and Enhanced Crop Growth - Blog - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/spray-irrigation/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/revolutionize-your-farming-with-yby-hydroponic-85042047.html",
+      "record": "05_knowledge/records/info-revolutionize-your-farming-with-yby-hydroponic-85042047.html.json",
+      "title": "YBY Hydroponics System Kit: Embrace Vertical Farming for Sustainable Crop Success - YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/hydroponic-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/diy-vertical-hydroponic-garden-made-easy-with-85134461.html",
+      "record": "05_knowledge/records/info-diy-vertical-hydroponic-garden-made-easy-with-85134461.html.json",
+      "title": "DIY Vertical Hydroponic Garden: Grow with YBY Hydroponic Tower - YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/hydroponic-system/vertical-hydroponic-tower-gardening.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/elevate-your-gardening-with-yby-hydro-garden-t-85190032.html",
+      "record": "05_knowledge/records/info-elevate-your-gardening-with-yby-hydro-garden-t-85190032.html.json",
+      "title": "YBY Hydro Garden Tower: Elevate Your Urban Gardening for Sustainable Delights - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/hydroponic-system/vertical-hydroponic-tower-gardening.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/maximize-crop-success-with-yby-hydroponics-far-85271287.html",
+      "record": "05_knowledge/records/info-maximize-crop-success-with-yby-hydroponics-far-85271287.html.json",
+      "title": "YBY Hydroponics Farming System: Maximize Crop Success with Sustainable Innovation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/hydroponic-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/optimize-your-greenhouse-efficiency-with-yby-r-85316549.html",
+      "record": "05_knowledge/records/info-optimize-your-greenhouse-efficiency-with-yby-r-85316549.html.json",
+      "title": "YBY Rolling Benches: Maximizing Greenhouse Efficiency for Elevated Growth - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/greenhouse-roller-benches/hydroponic-greenhouse-rolling-bench-system.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/enhance-your-greenhouse-productivity-with-yby-85356458.html",
+      "record": "05_knowledge/records/info-enhance-your-greenhouse-productivity-with-yby-85356458.html.json",
+      "title": "YBY Ebb and Flow Rolling Benches: Elevate Greenhouse Productivity with Innovative Solutions - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/greenhouse-roller-benches/hydroponic-greenhouse-rolling-bench-system.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/boost-efficiency-in-your-commercial-greenhouse-85395263.html",
+      "record": "05_knowledge/records/info-boost-efficiency-in-your-commercial-greenhouse-85395263.html.json",
+      "title": "Crop in Commercial Greenhouse with Commercial Greenhouse Rolling Benches | YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/greenhouse-roller-benches/hydroponic-greenhouse-rolling-bench-system.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/yby-drip-irrigation-system-nurturing-mature-t-85431008.html",
+      "record": "05_knowledge/records/info-yby-drip-irrigation-system-nurturing-mature-t-85431008.html.json",
+      "title": "Nurture Your Mature Trees with Precision: YBY Drip Irrigation System - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/optimize-greenhouse-space-with-yby-greenhouse-85482292.html",
+      "record": "05_knowledge/records/info-optimize-greenhouse-space-with-yby-greenhouse-85482292.html.json",
+      "title": "Optimizing Space and Efficiency for Enhanced Plant Growth|YBY Greenhouse Rolling Bench System - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/greenhouse-roller-benches/hydroponic-greenhouse-rolling-bench-system.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/elevate-your-cultivation-with-yby-rolling-benc-85510486.html",
+      "record": "05_knowledge/records/info-elevate-your-cultivation-with-yby-rolling-benc-85510486.html.json",
+      "title": "YBY Rolling Benches for Growing: Space-Saving Solutions for Elevated Cultivation Efficiency - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/greenhouse-roller-benches/hydroponic-greenhouse-rolling-bench-system.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/yby-ebb-and-flood-benches-elevate-cultivation-85533232.html",
+      "record": "05_knowledge/records/info-yby-ebb-and-flood-benches-elevate-cultivation-85533232.html.json",
+      "title": "Ebb and Flood Benches - Hydroponic Excellence for Elevated Plant Growth | YBY irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/greenhouse-roller-benches/hydroponic-greenhouse-rolling-bench-system.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/info/guide-to-installing-farmland-drip-irrigation-98353748.html",
+      "record": "05_knowledge/records/info-guide-to-installing-farmland-drip-irrigation-98353748.html.json",
+      "title": "Guide to Installing Farmland Drip Irrigation Systems and Connecting Drip Tape - Blog - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/precision-irrigation-drip-tape.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/introduction-to-irrigation-and-fertilization-s-53766957.html",
+      "record": "06_news/records/news-introduction-to-irrigation-and-fertilization-s-53766957.html.json",
+      "title": "Introduction To Irrigation And Fertilization Sprinkler Irrigation System - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/automatic-fertiliser-applicator-machine.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/which-drip-irrigation-system-is-better-53767004.html",
+      "record": "06_news/records/news-which-drip-irrigation-system-is-better-53767004.html.json",
+      "title": "Which Drip Irrigation System Is Better? - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/what-are-the-advantages-of-drip-irrigation-for-53767018.html",
+      "record": "06_news/records/news-what-are-the-advantages-of-drip-irrigation-for-53767018.html.json",
+      "title": "What Are The Advantages Of Drip Irrigation For Orchard Irrigation? - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/how-to-prevent-clogging-of-pipes-and-drippers-53767034.html",
+      "record": "06_news/records/news-how-to-prevent-clogging-of-pipes-and-drippers-53767034.html.json",
+      "title": "How To Prevent Clogging Of Pipes And Drippers in A Drip Irrigation System? - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/how-to-maintain-drip-irrigation-system-equipme-53767062.html",
+      "record": "06_news/records/news-how-to-maintain-drip-irrigation-system-equipme-53767062.html.json",
+      "title": "How To Maintain Drip Irrigation System Equipment - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/precautions-for-the-use-of-drip-irrigation-tap-53767204.html",
+      "record": "06_news/records/news-precautions-for-the-use-of-drip-irrigation-tap-53767204.html.json",
+      "title": "Precautions For The Use Of Drip Irrigation Tape - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/precision-irrigation-drip-tape.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/causes-of-drip-tape-burns-53767250.html",
+      "record": "06_news/records/news-causes-of-drip-tape-burns-53767250.html.json",
+      "title": "Causes Of Drip Tape Burns - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/precision-irrigation-drip-tape.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/irrigation-standard-of-drip-irrigation-belt-53767282.html",
+      "record": "06_news/records/news-irrigation-standard-of-drip-irrigation-belt-53767282.html.json",
+      "title": "Irrigation Standard Of Drip Irrigation Belt - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/precision-irrigation-drip-tape.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/why-drip-irrigation-tape-is-more-water-efficie-53767328.html",
+      "record": "06_news/records/news-why-drip-irrigation-tape-is-more-water-efficie-53767328.html.json",
+      "title": "Why Drip Irrigation Tape Is More Water Efficient Than Traditional Irrigation - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/precision-irrigation-drip-tape.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/how-to-judge-the-quality-of-drip-irrigation-be-53767339.html",
+      "record": "06_news/records/news-how-to-judge-the-quality-of-drip-irrigation-be-53767339.html.json",
+      "title": "How To Judge The Quality Of Drip Irrigation Belt - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/precision-irrigation-drip-tape.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/what-should-i-do-if-the-drip-irrigation-pipe-b-53767358.html",
+      "record": "06_news/records/news-what-should-i-do-if-the-drip-irrigation-pipe-b-53767358.html.json",
+      "title": "What Should I Do If The Drip Irrigation Pipe Bursts And Leaks? - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/inline-drip-irrigation-pipe.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/arrangement-spacing-of-drip-irrigation-tapes-53767369.html",
+      "record": "06_news/records/news-arrangement-spacing-of-drip-irrigation-tapes-53767369.html.json",
+      "title": "Arrangement Spacing Of Drip Irrigation Tapes - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/precision-irrigation-drip-tape.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/what-are-the-advantages-of-drip-irrigation-pip-53767390.html",
+      "record": "06_news/records/news-what-are-the-advantages-of-drip-irrigation-pip-53767390.html.json",
+      "title": "What Are The Advantages Of Drip Irrigation Pipes - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/inline-drip-irrigation-pipe.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/what-are-the-advantages-of-dropper-for-agricul-53767407.html",
+      "record": "06_news/records/news-what-are-the-advantages-of-dropper-for-agricul-53767407.html.json",
+      "title": "What Are The Advantages Of Dropper For Agricultural Irrigation - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [],
+      "status": "manual_review_no_forced_link"
+    },
+    {
+      "source_path": "/news/how-to-do-the-maintenance-of-drip-irrigation-b-53767426.html",
+      "record": "06_news/records/news-how-to-do-the-maintenance-of-drip-irrigation-b-53767426.html.json",
+      "title": "How To Do The Maintenance Of Drip Irrigation Belt - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/precision-irrigation-drip-tape.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/what-problems-should-be-paid-attention-to-when-53767451.html",
+      "record": "06_news/records/news-what-problems-should-be-paid-attention-to-when-53767451.html.json",
+      "title": "What Problems Should Be Paid Attention To When Installing The Dropper Belt - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [],
+      "status": "manual_review_no_forced_link"
+    },
+    {
+      "source_path": "/news/advantages-of-drip-irrigation-tape-53767462.html",
+      "record": "06_news/records/news-advantages-of-drip-irrigation-tape-53767462.html.json",
+      "title": "Advantages Of Drip Irrigation Tape - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/precision-irrigation-drip-tape.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/how-to-choose-the-drip-irrigation-pipe-correct-53767485.html",
+      "record": "06_news/records/news-how-to-choose-the-drip-irrigation-pipe-correct-53767485.html.json",
+      "title": "How To Choose The Drip Irrigation Pipe Correctly - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/inline-drip-irrigation-pipe.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/which-crops-are-drip-irrigation-belts-suitable-53767501.html",
+      "record": "06_news/records/news-which-crops-are-drip-irrigation-belts-suitable-53767501.html.json",
+      "title": "Which Crops Are Drip Irrigation Belts Suitable For? - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/precision-irrigation-drip-tape.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/why-do-drip-irrigation-pipes-get-clogged-53767510.html",
+      "record": "06_news/records/news-why-do-drip-irrigation-pipes-get-clogged-53767510.html.json",
+      "title": "Why Do Drip Irrigation Pipes Get Clogged? - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/inline-drip-irrigation-pipe.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/benefits-of-solar-irrigation-system-58355404.html",
+      "record": "06_news/records/news-benefits-of-solar-irrigation-system-58355404.html.json",
+      "title": "Solar Irrigation System Advantages and Applications - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/farm-irrigation-system/solar-irrigation-system.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/drawing-wisdom-from-traditional-agriculture-ir-60249159.html",
+      "record": "06_news/records/news-drawing-wisdom-from-traditional-agriculture-ir-60249159.html.json",
+      "title": "Drawing Wisdom from Traditional Agriculture Irrigation Culture - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [],
+      "status": "manual_review_no_forced_link"
+    },
+    {
+      "source_path": "/news/china-agriculture-irrigation-water-use-60249916.html",
+      "record": "06_news/records/news-china-agriculture-irrigation-water-use-60249916.html.json",
+      "title": "China Agriculture Bid Farewell To Traditional Flood Irrigation - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [],
+      "status": "manual_review_no_forced_link"
+    },
+    {
+      "source_path": "/news/china-makes-efforts-to-secure-irrigation-60559938.html",
+      "record": "06_news/records/news-china-makes-efforts-to-secure-irrigation-60559938.html.json",
+      "title": "China Makes Efforts To Secure Irrigation And Fight Drought - News -Yibiyuan Water-Saving Equipment Technology Co., Ltd. - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [],
+      "status": "manual_review_no_forced_link"
+    },
+    {
+      "source_path": "/news/china-be-world-s-largest-irrigation-country-62496548.html",
+      "record": "06_news/records/news-china-be-world-s-largest-irrigation-country-62496548.html.json",
+      "title": "China Be Largest Irrigation Country - 51% Arable Farmland Irrigation Rate -Yibiyuan - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [],
+      "status": "manual_review_no_forced_link"
+    },
+    {
+      "source_path": "/news/china-helps-cabodia-agriculture-water-projects-62497233.html",
+      "record": "06_news/records/news-china-helps-cabodia-agriculture-water-projects-62497233.html.json",
+      "title": "China Provides Concessional Loans For Cabodia Water Conservancy Projects - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [],
+      "status": "manual_review_no_forced_link"
+    },
+    {
+      "source_path": "/news/drip-irrigation-accessories-and-tools-68868239.html",
+      "record": "06_news/records/news-drip-irrigation-accessories-and-tools-68868239.html.json",
+      "title": "Drip Irrigation Accessories And Tools - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/pipes-pipe-fittings/drip-irrigation-accessories.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/drip-sprinkler-system-for-grass-watering-68868284.html",
+      "record": "06_news/records/news-drip-sprinkler-system-for-grass-watering-68868284.html.json",
+      "title": "Drip Sprinkler System For Grass Watering - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/garden-watering/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/vegetable-garden-irrigation-68868328.html",
+      "record": "06_news/records/news-vegetable-garden-irrigation-68868328.html.json",
+      "title": "Vegetable Garden Irrigation - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/garden-watering/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/agriculture-drip-irrigation-pipe-68868431.html",
+      "record": "06_news/records/news-agriculture-drip-irrigation-pipe-68868431.html.json",
+      "title": "Agriculture Drip Irrigation Pipe - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/inline-drip-irrigation-pipe.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/pvc-layflat-hose-71483677.html",
+      "record": "06_news/records/news-pvc-layflat-hose-71483677.html.json",
+      "title": "PVC Layflat Hose - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/pipes-pipe-fittings/pvc-layflat-hose.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/drip-irrigation-accessories-and-tools-71483791.html",
+      "record": "06_news/records/news-drip-irrigation-accessories-and-tools-71483791.html.json",
+      "title": "Drip Irrigation Accessories And Tools - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/pipes-pipe-fittings/drip-irrigation-accessories.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/drip-sprinkler-system-for-grass-watering-71483830.html",
+      "record": "06_news/records/news-drip-sprinkler-system-for-grass-watering-71483830.html.json",
+      "title": "Drip Sprinkler System For Grass Watering - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/garden-watering/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/agriculture-drip-irrigation-pipe-72631355.html",
+      "record": "06_news/records/news-agriculture-drip-irrigation-pipe-72631355.html.json",
+      "title": "Agriculture Drip Irrigation Pipe - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/inline-drip-irrigation-pipe.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/irrigation-water-cannon-big-rain-gun-72631378.html",
+      "record": "06_news/records/news-irrigation-water-cannon-big-rain-gun-72631378.html.json",
+      "title": "Irrigation Water Cannon Big Rain Gun - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/spray-irrigation/rain-gun-irrigation-sprinklers.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/agriculture-drip-irrigation-pipe-74156889.html",
+      "record": "06_news/records/news-agriculture-drip-irrigation-pipe-74156889.html.json",
+      "title": "Agriculture Drip Irrigation Pipe - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/inline-drip-irrigation-pipe.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/plastic-sprinkler-fittings-74156935.html",
+      "record": "06_news/records/news-plastic-sprinkler-fittings-74156935.html.json",
+      "title": "Plastic Sprinkler Fittings - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/spray-irrigation/"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/agriculture-drip-irrigation-pipe-74533405.html",
+      "record": "06_news/records/news-agriculture-drip-irrigation-pipe-74533405.html.json",
+      "title": "Agriculture Drip Irrigation Pipe - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/inline-drip-irrigation-pipe.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/drip-irrigation-system-parts-74533407.html",
+      "record": "06_news/records/news-drip-irrigation-system-parts-74533407.html.json",
+      "title": "Drip Irrigation System Parts - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/pipes-pipe-fittings/drip-irrigation-accessories.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/unlocking-agricultural-potential-the-fertigat-76025961.html",
+      "record": "06_news/records/news-unlocking-agricultural-potential-the-fertigat-76025961.html.json",
+      "title": "Unlocking Agricultural Potential: The Fertigation Revolution - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/drip-irrigation-system/automatic-fertiliser-applicator-machine.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/advantages-of-pp-compression-fittings-compared-76144029.html",
+      "record": "06_news/records/news-advantages-of-pp-compression-fittings-compared-76144029.html.json",
+      "title": "Advantages Of PP Compression Fittings Compared To Soldered Joints - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/pp-compression-fittings/pipe-polypropylene-compression-fittings-equal.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/dutch-bucket-hydroponics-77006064.html",
+      "record": "06_news/records/news-dutch-bucket-hydroponics-77006064.html.json",
+      "title": "Dutch Bucket Hydroponics - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [
+        "/hydroponic-system/dutch-bucket-hydroponic-system.html"
+      ],
+      "status": "candidate_title_match_requires_body_and_catalog_review"
+    },
+    {
+      "source_path": "/news/working-principle-and-advantages-of-dutch-barr-77006100.html",
+      "record": "06_news/records/news-working-principle-and-advantages-of-dutch-barr-77006100.html.json",
+      "title": "Working Principle And Advantages Of Dutch Barrel - News - Yibiyuan Water-Saving Equipment",
+      "candidate_targets": [],
+      "status": "manual_review_no_forced_link"
+    }
+  ],
+  "summary": {
+    "legacy_categories": 13,
+    "legacy_products": 105,
+    "knowledge": 88,
+    "news": 43,
+    "articles_with_candidates": 118,
+    "articles_manual_review": 13
+  }
+}
